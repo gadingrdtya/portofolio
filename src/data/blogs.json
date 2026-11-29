@@ -1,5 +1,26 @@
 [
   {
+    "id": "post-1795915045513",
+    "slug": "kenapa-supabase-builder-day-mengubah-cara-kita-bangun-backend-serverless-di-cloud",
+    "title": "Kenapa Supabase Builder Day Mengubah Cara Kita Bangun Backend Serverless di Cloud?",
+    "summary": "Supabase Builder Day di San Francisco mengumumkan Edge Functions, integrasi AI, dan workflow CI/CD baru untuk mempercepat pengembangan backend serverless.",
+    "content": "## Overview\nSupabase Builder Day yang diadakan di San Francisco memperkenalkan rangkaian fitur baru yang menargetkan developer yang ingin membangun backend serverless dengan cepat dan terkelola. Fokus utama acara adalah Edge Functions, integrasi AI, serta pipeline CI/CD yang terhubung langsung ke proyek Supabase.\n\n## Trade‑off Arsitektur Serverless vs Managed\n- **Cold start**: Edge Functions dijalankan di jaringan edge, mengurangi latency dibandingkan fungsi tradisional di cloud region.\n- **Statefulness**: Karena bersifat stateless, semua sesi harus disimpan di storage eksternal (misalnya Supabase Postgres atau Redis).\n- **Vendor lock‑in**: Menggunakan Supabase berarti mengandalkan ekosistemnya, namun API‑first design memudahkan migrasi ke provider lain bila diperlukan.\n\n> \"Dengan Edge Functions, kita dapat men-deploy kode dalam hitungan detik dan mengeksekusinya dekat dengan pengguna akhir,\" kata CEO Supabase pada sesi keynote.\n\n## Edge Functions & Performance\nSupabase Edge Functions dibangun di atas Deno runtime yang ringan. Contoh fungsi sederhana untuk memvalidasi token JWT:\n\n```js\nexport default async (req) => {\n  const auth = req.headers.get('authorization')?.split(' ')[1]\n  if (!auth) return new Response('Missing token', {status: 401})\n  // verifikasi token secara lokal tanpa panggilan jaringan\n  const payload = await verifyJwt(auth)\n  return new Response(JSON.stringify({user: payload.sub}), {status: 200})\n}\n```\n\n| Metric          | Traditional Cloud Function | Supabase Edge Function |\n|-----------------|----------------------------|------------------------|\n| Avg. Latency    | 120 ms                     | 45 ms                  |\n| Cold Start Time | ~800 ms                    | <50 ms                 |\n| Deploy Time     | 2‑3 menit                  | <30 detik              |\n\n## CI/CD & Developer Experience\nSupabase kini menyediakan integrasi native dengan GitHub Actions. Setiap push ke branch `main` otomatis memicu:\n- Build Deno bundle\n- Deploy ke edge network\n- Update schema Postgres bila ada migration\n\nPengembang dapat menambahkan file `.supabase/config.yml` untuk mengatur environment variables, secret management, dan preview deployments.\n\n## Best Practices & Migration Path\n1. **Isolasi fungsi**: Simpan logika bisnis di Edge Functions, gunakan Supabase Postgres untuk penyimpanan persisten.\n2. **Observability**: Manfaatkan built‑in logs dan metrics di dashboard Supabase; integrasikan dengan Grafana via Prometheus exporter.\n3. **Testing**: Jalankan unit test dengan `deno test` secara lokal, kemudian gunakan `supabase test` untuk end‑to‑end pada staging.\n4. **Gradual rollout**: Deploy versi baru dengan traffic split 10/90 untuk memantau error rate sebelum full rollout.\n\n## Kesimpulan\nSupabase Builder Day menegaskan posisi Supabase sebagai platform fullstack yang menyederhanakan workflow DevOps & Cloud. Dengan Edge Functions, integrasi CI/CD, dan fokus pada developer experience, tim dapat mempercepat iterasi produk tanpa mengorbankan performa atau kontrol data.\n",
+    "category": "DevOps & Cloud",
+    "tags": [
+      "Supabase",
+      "Builder Day",
+      "Serverless",
+      "Edge Functions",
+      "CI/CD",
+      "PostgreSQL"
+    ],
+    "date": "November 29, 2026",
+    "isoDate": "2026-11-29",
+    "readTime": "3 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVW5zMThQU2JFRll3MU56U200cWF1ZENpWTBpOG5aZmtPdDFxbVVXSFVEUjFLNDNIeG1pQWt1Y3pmUDVXeFFFa0lvdExFaVFIRHBSTkhKSUNhZmJpal9QWW1rTWN1UnhUaGNQTWVYZkN6MUgwM1Nmd1U2d1pON0hJcFctbGxpZExlNkh5TERwajk4aFFBaGNmYzM0QWsyNEhyRTlzakxraUdTUQ?oc=5",
+    "sourceName": "Superpower Daily"
+  },
+  {
     "id": "post-1795864651598",
     "slug": "kenapa-claude-code-bisa-menyelesaikan-pekerjaan-tanpa-pengawasan",
     "title": "Kenapa Claude Code Bisa Menyelesaikan Pekerjaan Tanpa Pengawasan?",

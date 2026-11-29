@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 28 Nov 2026 11:17:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:17:25 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Supabase Builder Day Mengubah Cara Kita Bangun Backend Serverless di Cloud?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-supabase-builder-day-mengubah-cara-kita-bangun-backend-serverless-di-cloud</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-supabase-builder-day-mengubah-cara-kita-bangun-backend-serverless-di-cloud</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
+      <category>DevOps &amp; Cloud</category>
+      <description><![CDATA[Supabase Builder Day di San Francisco mengumumkan Edge Functions, integrasi AI, dan workflow CI/CD baru untuk mempercepat pengembangan backend serverless.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Claude Code Bisa Menyelesaikan Pekerjaan Tanpa Pengawasan?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-claude-code-bisa-menyelesaikan-pekerjaan-tanpa-pengawasan</link>
