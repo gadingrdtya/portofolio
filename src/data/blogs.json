@@ -1,5 +1,25 @@
 [
   {
+    "id": "post-1795951053538",
+    "slug": "kenapa-postgresql-19-menawarkan-peningkatan-performa-signifikan-di-amd-epyc-venice",
+    "title": "Kenapa PostgreSQL 19 Menawarkan Peningkatan Performa Signifikan di AMD EPYC Venice?",
+    "summary": "PostgreSQL 19 dirilis dengan optimasi planner, parallel query, dan native WAL compression, diuji pada AMD EPYC Venice dengan peningkatan 12‑25 % pada benchmark.",
+    "content": "## Pendahuluan\n\nPostgreSQL 19 baru saja dirilis dengan serangkaian perbaikan performa yang diuji pada server AMD EPYC generasi ke‑6 “Venice”. Bagi developer backend yang mengandalkan query‑intensive workloads, peningkatan ini dapat memengaruhi arsitektur aplikasi, biaya cloud, dan pengalaman pengembangan.\n\n## Apa yang Baru di PostgreSQL 19?\n\n- **Optimasi Planner**: Algoritma costing yang lebih akurat mengurangi estimasi yang meleset pada join kompleks.\n- **Parallel Query yang Lebih Efisien**: Peningkatan manajemen worker process, terutama pada tabel besar dengan partitioning.\n- **Improved WAL Compression**: Mengurangi I/O pada write‑ahead log, penting untuk high‑throughput write workloads.\n- **Native Partition Pruning pada Runtime**: Memungkinkan pruning yang lebih dinamis berdasarkan nilai parameter.\n\n> “Benchmark menunjukkan peningkatan rata‑rata 12‑15 % pada TPC‑HB dan hingga 25 % pada beban OLTP yang intensif write.” – *Phoronix*\n\n## Dampak Praktis untuk Engineer Backend\n\n### 1. Skalabilitas Horizontal vs Vertikal\nDengan peningkatan paralelisme, tim dapat menurunkan jumlah node dalam cluster tanpa mengorbankan throughput. Namun, **trade‑off** muncul pada penggunaan CPU: worker process yang lebih banyak menambah overhead context‑switch pada CPU dengan core terbatas.\n\n### 2. Pengaturan Partitioning\nFitur pruning runtime memungkinkan skema partition yang lebih granular tanpa harus menulis trigger khusus. Contoh:\n\n```sql\nCREATE TABLE orders (\n    id BIGINT,\n    created_at DATE,\n    amount NUMERIC\n) PARTITION BY RANGE (created_at);\n```\n\nSetelah PostgreSQL 19, query yang menyertakan `WHERE created_at BETWEEN ...` akan otomatis memanfaatkan partition yang relevan bahkan bila nilai parameter diberikan secara dinamis.\n\n### 3. Penghematan I/O pada Cloud\nCompress WAL secara native mengurangi ukuran log yang harus disimpan di penyimpanan blok. Pada layanan seperti AWS EBS atau GCP Persistent Disk, ini dapat menurunkan biaya I/O hingga 20 %.\n\n## Perbandingan Ringkas: PostgreSQL 15 vs 19 pada AMD EPYC Venice\n\n| Fitur                     | PostgreSQL 15 | PostgreSQL 19 |\n|---------------------------|---------------|---------------|\n| Planner Costing           | Basic         | Advanced      |\n| Parallel Workers          | ≤ 8           | ≤ 12          |\n| WAL Compression           | Off/Manual    | On (native)   |\n| Runtime Partition Pruning| Tidak ada     | Ada           |\n| Benchmark TPC‑HB Avg. Δ%  | —             | +13%          |\n\n## Best Practices untuk Mengadopsi PostgreSQL 19\n\n- **Uji Beban di Lingkungan Staging**: Replikasi beban produksi pada instance EPYC Venice untuk mengukur gain nyata.\n- **Sesuaikan `max_parallel_workers_per_gather`**: Mulai dengan nilai 4‑6, lalu naikkan secara bertahap sambil memantau CPU steal.\n- **Aktifkan `wal_compression = on`**: Pastikan semua client driver mendukung protokol terbaru.\n- **Review Partition Strategy**: Manfaatkan `DEFAULT` partition untuk data yang tidak terprediksi, menghindari “hot partitions”.\n\n## Kesimpulan\n\nPostgreSQL 19 tidak hanya menambah fitur, tetapi juga memberikan dorongan performa yang signifikan pada hardware modern seperti AMD EPYC Venice. Bagi tim yang mengutamakan latency rendah dan biaya operasional efisien, upgrade ini layak dipertimbangkan, asalkan dilakukan dengan perencanaan beban kerja yang matang.\n",
+    "category": "Backend & Database",
+    "tags": [
+      "PostgreSQL",
+      "Performance",
+      "AMD EPYC",
+      "Backend",
+      "Database"
+    ],
+    "date": "November 29, 2026",
+    "isoDate": "2026-11-29",
+    "readTime": "3 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kUkM1RWpoSWJtVjlBajBwWkJtX1BjYUZlSWZRcUpSX0ZhNmdvU3VqWXV4dzZCUzBuTmtkcEFzR2JFbElTSURVLXpkXy04VjBLS0x4RzBsX2l6MmRPZ0p4ajFtTkE3cEU?oc=5",
+    "sourceName": "Phoronix"
+  },
+  {
     "id": "post-1795915045513",
     "slug": "kenapa-supabase-builder-day-mengubah-cara-kita-bangun-backend-serverless-di-cloud",
     "title": "Kenapa Supabase Builder Day Mengubah Cara Kita Bangun Backend Serverless di Cloud?",
