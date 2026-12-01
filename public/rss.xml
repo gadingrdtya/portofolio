@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:17:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:17:26 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa GitHub Copilot untuk JetBrains Bisa Mengubah Cara Kita Menulis Kode?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-github-copilot-untuk-jetbrains-bisa-mengubah-cara-kita-menulis-kode</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-github-copilot-untuk-jetbrains-bisa-mengubah-cara-kita-menulis-kode</guid>
+      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
+      <category>AI &amp; Developer Tools</category>
+      <description><![CDATA[GitHub Copilot kini hadir di IDE JetBrains dengan fitur otomatisasi, refactoring, dan rekomendasi kode berbasis AI, meningkatkan produktivitas developer.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Perubahan Terbaru pada JWT Authentication Mengharuskan Kita Meninjau Kembali Strategi Token?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-perubahan-terbaru-pada-jwt-authentication-mengharuskan-kita-meninjau-kembali-strategi-token</link>
