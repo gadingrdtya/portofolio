@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:17:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:17:25 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Supabase Kini Bisa Deploy Kebanyakan Database Baru di Dunia?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-supabase-kini-bisa-deploy-kebanyakan-database-baru-di-dunia</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-supabase-kini-bisa-deploy-kebanyakan-database-baru-di-dunia</guid>
+      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
+      <category>DevOps &amp; Cloud</category>
+      <description><![CDATA[Supabase menambahkan dukungan otomatis untuk mayoritas database baru, mempermudah provisioning, scaling, dan integrasi CI/CD bagi tim devops modern.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa GitHub Copilot untuk JetBrains Bisa Mengubah Cara Kita Menulis Kode?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-github-copilot-untuk-jetbrains-bisa-mengubah-cara-kita-menulis-kode</link>

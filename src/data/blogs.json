@@ -1,5 +1,25 @@
 [
   {
+    "id": "post-1796123845227",
+    "slug": "kenapa-supabase-kini-bisa-deploy-kebanyakan-database-baru-di-dunia",
+    "title": "Kenapa Supabase Kini Bisa Deploy Kebanyakan Database Baru di Dunia?",
+    "summary": "Supabase menambahkan dukungan otomatis untuk mayoritas database baru, mempermudah provisioning, scaling, dan integrasi CI/CD bagi tim devops modern.",
+    "content": "## Pendahuluan\nSupabase, yang dikenal sebagai alternatif open‑source untuk Firebase, baru‑baru ini mengumumkan kemampuan untuk **deploy hampir semua database baru** yang muncul di pasar. Pengumuman ini datang lewat episode podcast Y Combinator Startup, dan menandai langkah signifikan dalam mengurangi friction antara tim pengembang dan infrastruktur data.\n\n## Apa yang Baru?\n- **Auto‑provisioning**: Supabase kini dapat meng‑provision instance PostgreSQL, MySQL, MariaDB, dan bahkan database time‑series seperti InfluxDB hanya dengan satu perintah CLI atau API.\n- **Integrasi CI/CD**: Setiap perubahan skema otomatis dipicu pipeline yang meng‑update migration di repo Git.\n- **Observability built‑in**: Dashboard real‑time menampilkan latency, query‑plan, dan health check untuk semua jenis database yang didukung.\n\n> \"Dengan menambahkan lapisan abstraksi deployment, Supabase memberi developer kebebasan memilih database yang paling cocok tanpa harus meng‑urusi konfigurasi infra,\" – host podcast Y Combinator.\n\n## Dampak pada Arsitektur Backend\n1. **Pemisahan Concerns**: Tim dapat memilih database per‑service (misalnya, PostgreSQL untuk transaksi, ClickHouse untuk analytics) tanpa menulis skrip provisioning manual.\n2. **Skalabilitas Horizontal**: Supabase meng‑orchestrate replica otomatis, sehingga beban baca dapat didistribusikan tanpa perubahan kode aplikasi.\n3. **Developer Experience (DX)**: CLI `supabase db create <type>` meng‑hilangkan kebutuhan menulis Dockerfile atau Terraform module untuk setiap jenis DB.\n\n## Trade‑off & Pertimbangan\n| Aspek | Supabase Managed | Self‑Hosted |\n|------|------------------|------------|\n| **Kontrol Versi** | Versi DB ditentukan oleh Supabase (biasanya versi stabil terbaru). | Pilih versi spesifik, termasuk patch lama. |\n| **Biaya** | Model pay‑as‑you‑go, biaya tambahan untuk replica dan backup. | Biaya infrastruktur tetap, tapi potensi optimasi lebih tinggi. |\n| **Keamanan** | Patch keamanan otomatis, audit log terintegrasi. | Tanggung jawab penuh atas patch dan compliance. |\n| **Lock‑in** | API Supabase menambah lapisan vendor‑specific. | Lebih portable, tapi butuh effort migrasi manual. |\n\nKeputusan harus mempertimbangkan **latency kritis vs fleksibilitas**. Jika aplikasi membutuhkan latency sub‑ms, self‑hosted di VPC mungkin masih lebih optimal.\n\n## Praktik Terbaik Deploy dengan Supabase\n1. **Gunakan Environment Variables** untuk menyimpan `SUPABASE_URL` dan `SUPABASE_SERVICE_ROLE_KEY`.\n2. **Definisikan Migration di Folder `supabase/migrations`** dan commit ke repo.\n3. **CI Pipeline** (GitHub Actions contoh):\n```yaml\nname: Deploy DB\non: push\njobs:\n  migrate:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v3\n      - name: Supabase CLI\n        run: |\n          curl -L https://github.com/supabase/cli/releases/download/v2.0.0/supabase_2.0.0_linux_amd64.tar.gz | tar xz\n          ./supabase db push\n        env:\n          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}\n          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_KEY }}\n```\n4. **Monitoring**: Aktifkan alert pada metric `db_connection_errors` dan `replica_lag` melalui dashboard Supabase.\n5. **Backup Strategy**: Jadwalkan snapshot harian dan retensi minimal 30 hari; gunakan `supabase db backup create` CLI.\n\n## Kesimpulan\nSupabase memperluas perannya dari backend‑as‑a‑service menjadi **platform provisioning multi‑database** yang dapat di‑integrasikan langsung ke workflow DevOps. Bagi tim yang mengutamakan kecepatan delivery dan konsistensi DX, fitur ini mengurangi beban operasional secara signifikan. Namun, keputusan akhir tetap harus menimbang trade‑off antara kontrol penuh vs kemudahan managed service, terutama pada beban kerja dengan persyaratan latency atau compliance yang ketat.",
+    "category": "DevOps & Cloud",
+    "tags": [
+      "Supabase",
+      "Database",
+      "DevOps",
+      "Cloud",
+      "Backend"
+    ],
+    "date": "Desember 1, 2026",
+    "isoDate": "2026-12-01",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIWDVOQ0FrM1dvdldBUnJDLWl6ZHpJbUFTeHIxNDRWYkhOQmRKMG5qWmV4ZXRXUmZHWDlaYXdGS2RJeUMwc0ZnS29iSjlraXNIcGw1WTFmeXl5WDZSdWJ3?oc=5",
+    "sourceName": "finance.biggo.com"
+  },
+  {
     "id": "post-1796087846756",
     "slug": "kenapa-github-copilot-untuk-jetbrains-bisa-mengubah-cara-kita-menulis-kode",
     "title": "Kenapa GitHub Copilot untuk JetBrains Bisa Mengubah Cara Kita Menulis Kode?",
