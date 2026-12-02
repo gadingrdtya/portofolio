@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:17:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:17:32 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Permintaan Atlas MongoDB Meningkat dan Apa Artinya untuk Backend Developer?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-permintaan-atlas-mongodb-meningkat-dan-apa-artinya-untuk-backend-developer</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-permintaan-atlas-mongodb-meningkat-dan-apa-artinya-untuk-backend-developer</guid>
+      <pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[MongoDB catat pertumbuhan kuat Q3, naik 40% permintaan Atlas, memperkuat layanan cloud DB dengan fitur otomatisasi dan performa tinggi.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Supabase Kini Bisa Deploy Kebanyakan Database Baru di Dunia?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-supabase-kini-bisa-deploy-kebanyakan-database-baru-di-dunia</link>
