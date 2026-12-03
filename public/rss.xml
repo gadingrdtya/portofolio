@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:17:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:17:31 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa AI menjadi Prioritas Nasional dalam Tooling Developer?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-ai-menjadi-prioritas-nasional-dalam-tooling-developer</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-ai-menjadi-prioritas-nasional-dalam-tooling-developer</guid>
+      <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
+      <category>AI &amp; Developer Tools</category>
+      <description><![CDATA[Bernie Sanders mengumumkan AI sebagai darurat nasional, memaksa Kongres mengatur penggunaan AI untuk mencegah bencana bagi umat manusia.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Perangkat Keamanan Web Generasi Baru Penting untuk Developer?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-perangkat-keamanan-web-generasi-baru-penting-untuk-developer</link>
