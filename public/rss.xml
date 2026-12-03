@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:17:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:17:29 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Perangkat Keamanan Web Generasi Baru Penting untuk Developer?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-perangkat-keamanan-web-generasi-baru-penting-untuk-developer</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-perangkat-keamanan-web-generasi-baru-penting-untuk-developer</guid>
+      <pubDate>Thu, 03 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Architecture &amp; Security</category>
+      <description><![CDATA[Barracuda memperkenalkan Secure Web Gateway berbasis cloud dengan TLS inspection, menambah keamanan API dan microservice tanpa mengorbankan performa secara signifikan.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Paket npm Vite Berbahaya Bisa Mengancam Keamanan Frontend Anda?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-paket-npm-vite-berbahaya-bisa-mengancam-keamanan-frontend-anda</link>
