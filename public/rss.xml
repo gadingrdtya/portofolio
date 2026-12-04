@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:17:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:17:37 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Cloudflare Workers Lebih Cepat Daripada AWS Lambda@Edge?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-cloudflare-workers-lebih-cepat-daripada-aws-lambdaedge</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-cloudflare-workers-lebih-cepat-daripada-aws-lambdaedge</guid>
+      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
+      <category>DevOps &amp; Cloud</category>
+      <description><![CDATA[Cloudflare Workers mencatat latensi sub‑1 ms di edge, sementara AWS Lambda@Edge rata‑rata 800 ms. Artikel ini kupas trade‑off arsitektur, DX, dan best practice untuk developer web modern.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa AI menjadi Prioritas Nasional dalam Tooling Developer?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-ai-menjadi-prioritas-nasional-dalam-tooling-developer</link>
