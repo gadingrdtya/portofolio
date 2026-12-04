@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 04 Dec 2026 01:17:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:17:27 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa AWS Menyediakan Playground PostgreSQL untuk AI Coding Agents?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-aws-menyediakan-playground-postgresql-untuk-ai-coding-agents</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-aws-menyediakan-playground-postgresql-untuk-ai-coding-agents</guid>
+      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[AWS memperkenalkan PostgreSQL sandbox khusus untuk agen AI coding, memungkinkan pengujian query otomatis dengan keamanan terisolasi.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Cloudflare Workers Lebih Cepat Daripada AWS Lambda@Edge?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-cloudflare-workers-lebih-cepat-daripada-aws-lambdaedge</link>
