@@ -1,5 +1,24 @@
 [
   {
+    "id": "post-1796433445840",
+    "slug": "kenapa-typescript-7-1-rc-membawa-compiler-native-ke-browser",
+    "title": "Kenapa TypeScript 7.1 RC Membawa Compiler Native ke Browser?",
+    "summary": "TypeScript 7.1 RC memperkenalkan compiler native berbasis WebAssembly yang dapat dijalankan langsung di browser, mempercepat feedback loop developer frontend.",
+    "content": "## Pendahuluan\nTypeScript 7.1 RC baru saja diumumkan oleh tim Microsoft dengan fitur paling mencolok: **compiler native yang dapat dijalankan langsung di browser**. Ini bukan sekadar transpiler berbasis JavaScript, melainkan implementasi yang memanfaatkan WebAssembly untuk mengeksekusi proses kompilasi di sisi klien.\n\n> “Dengan compiler di browser, kita dapat mengurangi siklus feedback dan meningkatkan iterasi UI secara real‑time.” – Tim Visual Studio Magazine\n\n## Mengapa Ini Penting untuk Frontend Engineer?\n- **Feedback loop lebih cepat** – Tidak perlu menunggu proses build di Node.js; kode TypeScript dapat dikompilasi seketika ketika developer menulis di editor berbasis web.\n- **Pengurangan beban server** – Build CI/CD yang biasanya mengeksekusi `tsc` dapat dipindahkan ke client, menghemat resource CI.\n- **Eksperimen sandbox** – Pengguna dapat mencoba fitur baru TypeScript tanpa menginstal apa‑apa, cocok untuk demo library atau tutorial interaktif.\n\n## Trade‑off Arsitektural\n| Aspek | Compiler di Browser (WebAssembly) | Compiler di Node.js |\n|------|-----------------------------------|----------------------|\n| **Startup latency** | ~150 ms (download WASM) | <10 ms (lokal) |\n| **Memory usage** | 50‑100 MB per sesi | 30‑60 MB |\n| **Integrasi tooling** | Perlu adaptor API (tsc‑wasm) | Langsung via npm |\n| **Keamanan** | Isolasi sandbox, tidak akses FS | Bisa mengakses FS lokal |\n\n- **Latency**: Untuk proyek besar, waktu unduh WASM dapat menambah delay pertama kali. Solusinya, cache di Service Worker.\n- **Memory**: Browser memiliki batas memori yang lebih ketat dibanding server; kompilasi file besar harus dipartisi.\n- **Tooling**: Ekosistem plugin masih dalam tahap early‑adopter. Beberapa plugin ESLint/Prettier belum mendukung API WASM.\n\n## Praktik Implementasi di Proyek Nyata\n1. **Setup**  \n   Tambahkan paket `typescript-wasm` via CDN atau npm:\n   ```ts\n   import { compile } from \"typescript\";\n   const source = \"let x: number = 5;\";\n   const result = compile(source, { target: \"ES2022\" });\n   console.log(result.outputText);\n   ```\n2. **Integrasi dengan Vite**  \n   Buat plugin Vite yang memanggil compiler WASM pada fase `transform`. Ini memungkinkan hot‑module‑replacement (HMR) untuk TypeScript tanpa proses bundling terpisah.\n3. **Cache Hasil Kompilasi**  \n   Simpan output di IndexedDB; pada reload selanjutnya, hanya file yang berubah yang dikompilasi ulang.\n\n## Dampak pada Developer Experience (DX)\n- **Live Playground**: Dokumentasi library kini dapat menyertakan editor yang mengeksekusi TypeScript secara native, meningkatkan pemahaman.\n- **Reduced Context Switch**: Developer tidak perlu berpindah ke terminal untuk menjalankan `tsc --watch`; semua terjadi di dalam IDE berbasis web.\n- **Debugging Lebih Dekat ke Runtime**: Karena kompilasi terjadi di browser, sourcemap dapat dihasilkan secara langsung dan dipakai oleh DevTools.\n\n## Kesimpulan\nTypeScript 7.1 RC membuka peluang baru bagi tim frontend yang mengutamakan kecepatan iterasi dan pengalaman developer yang mulus. Namun, keputusan untuk mengadopsi compiler native harus mempertimbangkan ukuran bundle, strategi caching, dan kesiapan tooling. Untuk proyek skala kecil hingga menengah, manfaat feedback real‑time biasanya melebihi biaya overhead awal. Sedangkan untuk aplikasi enterprise dengan ribuan file, pendekatan hybrid—compiler di Node.js untuk CI dan WASM di browser untuk playground—menjadi pilihan yang lebih seimbang.",
+    "category": "Frontend Development",
+    "tags": [
+      "TypeScript",
+      "Compiler",
+      "WebAssembly",
+      "Frontend"
+    ],
+    "date": "Desember 5, 2026",
+    "isoDate": "2026-12-05",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZF80WEZRSmFrd2hjbEpSMEwwWjFWOEowSEdURkhiMG54b0tMX0EyNWJER3cxaVBnc2NvRkxDNERCTERXUElMakNUR3VacVhLZDBtRVllcGJyVzBxY1dmMUZNS1lNT1lIZThTRHB6RXZCOVM2MzJPSE5LYVdDako5V3RvSWktWElNUUVWMUlBRXlNSmhVdWxMV3pYZ284TXlUWXBLaGo5aW1lelE1Y1dtY0JGYy0?oc=5",
+    "sourceName": "Visual Studio Magazine"
+  },
+  {
     "id": "post-1796383047858",
     "slug": "kenapa-aws-menyediakan-playground-postgresql-untuk-ai-coding-agents",
     "title": "Kenapa AWS Menyediakan Playground PostgreSQL untuk AI Coding Agents?",
