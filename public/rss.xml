@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:17:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:17:26 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Kern Variable Font Playground dengan Next.js dan Framer Motion Menjadi Pilihan Utama Developer Frontend?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-kern-variable-font-playground-dengan-nextjs-dan-framer-motion-menjadi-pilihan-utama-developer-frontend</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-kern-variable-font-playground-dengan-nextjs-dan-framer-motion-menjadi-pilihan-utama-developer-frontend</guid>
+      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Frontend Development</category>
+      <description><![CDATA[Kern memperkenalkan playground variable font berbasis Next.js dan Framer Motion, memadukan performa, animasi halus, dan DX modern.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa PostgreSQL Committed Migration 2 Melaporkan Zero pada Go Runner?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-postgresql-committed-migration-2-melaporkan-zero-pada-go-runner</link>
