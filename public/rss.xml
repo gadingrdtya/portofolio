@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:17:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:17:27 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa PostgreSQL Committed Migration 2 Melaporkan Zero pada Go Runner?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-postgresql-committed-migration-2-melaporkan-zero-pada-go-runner</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-postgresql-committed-migration-2-melaporkan-zero-pada-go-runner</guid>
+      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[PostgreSQL Committed Migration 2 mencatat zero latency pada Go runner, menimbulkan pertanyaan tentang metrik internal dan optimasi migrasi.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa AI Agents Membuat 60% Database Baru di Supabase?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-ai-agents-membuat-60-persen-database-baru-di-supabase</link>
