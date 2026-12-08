@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:17:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:17:26 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Instinct dan DoorDash Mengadopsi Model Pengiriman Berbasis Agen?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-instinct-dan-doordash-mengadopsi-model-pengiriman-berbasis-agen</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-instinct-dan-doordash-mengadopsi-model-pengiriman-berbasis-agen</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <category>AI &amp; Developer Tools</category>
+      <description><![CDATA[Instinct dan DoorDash mengumumkan kolaborasi untuk mengaktifkan pengiriman berbasis agen yang didukung AI, memperkenalkan API real‑time, webhook, dan toolkit developer baru.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Fastly Memisahkan Biaya Setup dan Renewal pada Layanan Web Security di Jepang?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-fastly-memisahkan-biaya-setup-dan-renewal-pada-layanan-web-security-di-jepang</link>
