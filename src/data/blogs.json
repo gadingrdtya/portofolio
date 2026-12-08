@@ -1,5 +1,23 @@
 [
   {
+    "id": "post-1796692644383",
+    "slug": "kenapa-fastly-memisahkan-biaya-setup-dan-renewal-pada-layanan-web-security-di-jepang",
+    "title": "Kenapa Fastly Memisahkan Biaya Setup dan Renewal pada Layanan Web Security di Jepang?",
+    "summary": "Fastly memperkenalkan System Support yang memisahkan biaya setup dan renewal untuk layanan keamanan web di Jepang, memberi developer kontrol biaya lebih granular.",
+    "content": "## Pendahuluan\nFastly baru‑baru ini mengumumkan *System Support* yang memisahkan biaya **setup** dan **renewal** untuk layanan keamanan web di Jepang. Langkah ini bukan sekadar perubahan penagihan, melainkan memengaruhi cara tim engineering merancang, meng‑deploy, dan meng‑operasikan proteksi aplikasi mereka.\n\n> \"System Support separates setup and renewal costs for Fastly web security in Japan\"\n\nArtikel ini membahas implikasi teknis bagi developer full‑stack, khususnya pada arsitektur, performa, dan *developer experience* (DX).\n\n## Dampak pada Arsitektur & Pengembangan\n### Pemisahan Biaya Setup vs Renewal\n- **Setup cost** biasanya dibayar sekali saat mengaktifkan layanan (misalnya WAF, DDoS protection). Ini mencakup konfigurasi awal, integrasi API, dan audit keamanan.\n- **Renewal cost** dibayar secara periodik (bulanan/tahunan) untuk mempertahankan layanan aktif. Dengan pemisahan, tim dapat:\n  1. **Menguji** konfigurasi di lingkungan staging tanpa menanggung biaya renewal penuh.\n  2. **Membatalkan** layanan setelah masa percobaan tanpa konsekuensi finansial jangka panjang.\n\n### Pengaruh pada CI/CD dan Automasi\nDeveloper dapat men‑integrasikan **Fastly API** ke pipeline CI/CD untuk meng‑provision setup secara otomatis. Karena renewal terpisah, pipeline dapat meng‑skip langkah renewal selama fase testing, mengurangi waktu build.\n\n```bash\n# Contoh script provisioning Fastly WAF via API\ncurl -X POST \"https://api.fastly.com/service/${SERVICE_ID}/version/${VERSION}/waf\" \\\n  -H \"Fastly-Key: $FASTLY_TOKEN\" \\\n  -d 'name=MyWAF&active=true'\n```\n\n### Pertimbangan Performansi & Keamanan\n- **Latency**: Fastly tetap berada di edge, jadi pemisahan biaya tidak mengubah latensi. Namun, tim harus memastikan *rule set* yang dipilih pada fase setup sudah optimal, karena perubahan di renewal biasanya tidak memengaruhi rule runtime.\n- **Surface attack**: Dengan biaya setup yang lebih transparan, organisasi cenderung lebih selektif dalam mengaktifkan modul keamanan (misal, bot management vs. OWASP Top 10). Ini mengurangi *attack surface* yang tidak perlu.\n\n## Best Practices untuk Developer\n### Monitoring & Alerting\n1. **Tag biaya** pada setiap layanan Fastly di tool cost‑monitoring (misal, CloudHealth). Tag `fastly:setup` vs `fastly:renewal` memudahkan analisis ROI.\n2. **Alert** pada expiry date renewal untuk menghindari downtime keamanan.\n\n### Mengoptimalkan Cost Management\n- **Gunakan mode trial**: Fastly menyediakan trial untuk setup; manfaatkan untuk validasi rule sebelum berkomitmen pada renewal.\n- **Scale down**: Jika traffic menurun, pertimbangkan men‑disable modul premium pada renewal, sambil tetap menjaga rule dasar.\n\n## Kesimpulan\nPemecahan biaya setup dan renewal oleh Fastly memberi developer kontrol finansial yang lebih granular tanpa mengorbankan performa atau keamanan. Dari perspektif arsitektur, ini memungkinkan eksperimen cepat di lingkungan staging, integrasi yang lebih bersih ke CI/CD, dan manajemen biaya yang transparan. Untuk tim yang mengutamakan *DX* dan *cost efficiency*, mengadopsi model ini berarti dapat menyesuaikan proteksi sesuai kebutuhan bisnis secara dinamis, sambil tetap menjaga standar keamanan edge yang tinggi.",
+    "category": "Architecture & Security",
+    "tags": [
+      "Fastly",
+      "Web Security",
+      "System Support"
+    ],
+    "date": "Desember 8, 2026",
+    "isoDate": "2026-12-08",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNl9HMFBkNHEwX0F1MmJ2YkNTc0drVUxUalRUUTFTU2NhSThhR3VTS3lWb01QNkdsaE9lY3FacWlNd2xVVGY3Vjh6NkRYcmFmb3o3Mm1tamJPM3VmWFZ1Vkt1S0h5RjlsMndyNjh4aXJXaGhBRWxKckxqT2k0SURCU18wdlRrNURpYmIzb0hncWZfUWw0ZVg0cXRqVnl2UmpRQzg0VTI3SG5YNUU2TTZJanZn?oc=5",
+    "sourceName": "Daily Host News"
+  },
+  {
     "id": "post-1796642246345",
     "slug": "kenapa-kern-variable-font-playground-dengan-nextjs-dan-framer-motion-menjadi-pilihan-utama-developer-frontend",
     "title": "Kenapa Kern Variable Font Playground dengan Next.js dan Framer Motion Menjadi Pilihan Utama Developer Frontend?",
