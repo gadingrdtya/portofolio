@@ -1,5 +1,25 @@
 [
   {
+    "id": "post-1796779069062",
+    "slug": "kenapa-supabase-menarik-investasi-besar-dari-gic-dan-apa-artinya-bagi-developer",
+    "title": "Kenapa Supabase Menarik Investasi Besar dari GIC dan Apa Artinya bagi Developer?",
+    "summary": "Supabase dapat pendanaan signifikan dari GIC, memperkuat roadmap cloud‑native, meningkatkan fitur realtime & scaling untuk developer.",
+    "content": "## Latar Belakang\nSupabase, platform open‑source yang mengklaim “Firebase alternative”, baru saja mengumumkan bahwa GIC, dana kekayaan negara Singapura, memimpin putaran pendanaan terbaru. Ini menandakan kepercayaan institusional pada model **backend‑as‑a‑service** (BaaS) yang dibangun di atas PostgreSQL.\n\n## Apa Itu Supabase?\nSupabase menyediakan:\n- Database PostgreSQL terkelola dengan API RESTful otomatis.\n- Auth service berbasis JWT.\n- Realtime engine yang memanfaatkan logical replication.\n- Storage untuk file statis.\nSemua komponen dapat di‑integrasikan lewat satu SDK JavaScript, Go, atau Python.\n\n## Dampak Investasi GIC\n> “Investasi ini memperkuat kemampuan Supabase untuk meningkatkan skala global dan menambah fitur enterprise,” – pernyataan resmi GIC.\n\n### Skalabilitas & Infrastruktur\nDengan dana tambahan, Supabase berencana:\n- Menambah **regional clusters** di Asia‑Pacific, mengurangi latency untuk developer di wilayah tersebut.\n- Mengoptimalkan **connection pooling** pada PostgreSQL, penting untuk aplikasi dengan ribuan concurrent users.\n- Menyediakan **dedicated VPC** bagi pelanggan enterprise, meningkatkan keamanan jaringan.\n\n### Pengalaman Developer (DX)\n- **Auto‑generated Typescript types** dari schema PostgreSQL meminimalkan boilerplate.\n- **Realtime subscriptions** kini mendukung filter level server, mengurangi beban bandwidth.\n- **CLI** yang di‑upgrade memungkinkan deployment dengan satu perintah, mirip dengan Vercel.\n\n## Praktik Terbaik & Trade‑off\n| Aspek | Supabase | Firebase |\n|------|----------|----------|\n| Database | PostgreSQL (SQL, ACID) | Firestore (NoSQL) |\n| Skalabilitas | Horizontal via read replicas | Auto‑scale native |\n| Biaya | Pay‑as‑you‑go, open‑source | Tiered, terkadang mahal |\n| Lock‑in | Rendah, dapat migrasi | Tinggi, vendor‑specific |\n\n**Trade‑off utama**:\n- **SQL vs NoSQL**: PostgreSQL memberi konsistensi kuat, cocok untuk transaksi finansial, namun memerlukan perencanaan indeks yang matang.\n- **Self‑hosted vs Managed**: Supabase menawarkan opsi self‑hosted, memberi kontrol penuh, tetapi menambah beban ops. Managed service mengurangi overhead ops namun menambah biaya.\n\n### Contoh Kode: Membuat Realtime Listener\n```ts\nimport { createClient } from '@supabase/supabase-js'\n\nconst supabase = createClient(\n  'https://xyz.supabase.co',\n  'public-anon-key'\n)\n\nconst channel = supabase\n  .channel('public:messages')\n  .on('postgres_changes', { event: '*', schema: 'public', table: 'messages' }, payload => {\n    console.log('Change received:', payload)\n  })\n  .subscribe()\n```\nKode di atas menunjukkan betapa singkatnya setup realtime dibandingkan menulis listener WebSocket manual.\n\n## Kesimpulan\nInvestasi GIC bukan sekadar suntikan dana, melainkan sinyal bahwa **cloud‑native BaaS berbasis SQL** kini siap bersaing di pasar enterprise. Bagi developer, ini berarti:\n- Akses ke infrastruktur yang lebih dekat secara geografis.\n- Fitur realtime dan auth yang lebih matang.\n- Pilihan antara mengelola sendiri atau memakai layanan terkelola dengan biaya terprediksi.\n\nDengan memahami trade‑off arsitektural, tim dapat memanfaatkan Supabase untuk membangun aplikasi web yang **scalable, secure, dan developer‑friendly** tanpa terjebak lock‑in vendor.",
+    "category": "DevOps & Cloud",
+    "tags": [
+      "Supabase",
+      "GIC",
+      "BaaS",
+      "PostgreSQL",
+      "Realtime"
+    ],
+    "date": "Desember 9, 2026",
+    "isoDate": "2026-12-09",
+    "readTime": "3 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdlRSMW52SmZFLUNxd3hneVNEVlhnS09ZbmtpWUh0dGQ5bnlCcnRRNzNNT0ZtVC1URGF2N25zd2F0VDYxODRRSU0wUnNIWk04b2lfcFJDc0ZVdGRhTkJMQzhVSTVmZmp4eHZRM0lEZFBmRGliNDJrVGRCMEw2S2FDNF9fYXBGUQ?oc=5",
+    "sourceName": "Sovereign Wealth Fund Institute | SWFI"
+  },
+  {
     "id": "post-1796728646579",
     "slug": "kenapa-instinct-dan-doordash-mengadopsi-model-pengiriman-berbasis-agen",
     "title": "Kenapa Instinct dan DoorDash Mengadopsi Model Pengiriman Berbasis Agen?",
