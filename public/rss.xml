@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:17:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:17:28 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Mengelola Custom Pattern Dry Runs via REST API di GitHub Penting untuk Backend Engineer?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-mengelola-custom-pattern-dry-runs-via-rest-api-di-github-penting-untuk-backend-engineer</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-mengelola-custom-pattern-dry-runs-via-rest-api-di-github-penting-untuk-backend-engineer</guid>
+      <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[GitHub menambahkan REST API untuk dry run custom pattern, memungkinkan validasi pola tanpa menjalankan pipeline penuh, mengurangi waktu feedback dan biaya compute.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Supabase Menarik Investasi Besar dari GIC dan Apa Artinya bagi Developer?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-supabase-menarik-investasi-besar-dari-gic-dan-apa-artinya-bagi-developer</link>

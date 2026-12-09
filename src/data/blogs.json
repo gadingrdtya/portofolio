@@ -1,5 +1,25 @@
 [
   {
+    "id": "post-1796815048720",
+    "slug": "kenapa-mengelola-custom-pattern-dry-runs-via-rest-api-di-github-penting-untuk-backend-engineer",
+    "title": "Kenapa Mengelola Custom Pattern Dry Runs via REST API di GitHub Penting untuk Backend Engineer?",
+    "summary": "GitHub menambahkan REST API untuk dry run custom pattern, memungkinkan validasi pola tanpa menjalankan pipeline penuh, mengurangi waktu feedback dan biaya compute.",
+    "content": "## Pendahuluan\n\nGitHub baru-baru ini memperkenalkan kemampuan mengelola *custom pattern* dry runs melalui REST API. Fitur ini memungkinkan tim CI/CD untuk memvalidasi pola pencarian log atau file tanpa men-trigger pipeline penuh, mengurangi waktu feedback dan biaya compute.\n\n## Apa Itu Custom Pattern Dry Run?\n\n- **Custom Pattern**: pola regex atau glob yang didefinisikan pengguna untuk memfilter artefak, log, atau hasil pencarian dalam repository.\n- **Dry Run**: eksekusi simulasi yang mengembalikan contoh data yang cocok tanpa menjalankan seluruh workflow.\n\n> \"Dry run memberikan sinyal cepat apakah pola kita sudah tepat sebelum menunggu job CI selesai,\" kata *GitHub Engineering*.\n\n## Mengapa REST API?\n\n1. **Automasi Terpusat** – Semua tim dapat mengintegrasikan validasi pola ke dalam skrip provisioning atau pipeline YAML.\n2. **Konsistensi** – API memastikan response format yang stabil (`application/json`) dibandingkan parsing output CLI.\n3. **Skalabilitas** – Endpoint dapat dipanggil secara paralel, memanfaatkan rate‑limit yang terkelola GitHub.\n\n## Contoh Implementasi\n\n```bash\n# Simulasi pola \"*.log\" pada repository \"my-org/my-repo\"\ncurl -X POST \\\n  -H \"Authorization: Bearer $GH_TOKEN\" \\\n  -H \"Accept: application/vnd.github+json\" \\\n  https://api.github.com/repos/my-org/my-repo/patterns/dry-run \\\n  -d '{\"pattern\":\"*.log\",\"type\":\"glob\"}'\n```\n\nResponse contoh:\n\n```json\n{\n  \"matched_files\": [\"logs/app.log\",\"logs/error.log\"],\n  \"total\": 2,\n  \"dry_run\": true\n}\n```\n\n## Trade‑off Arsitektural\n\n| Aspek | Keuntungan | Risiko / Trade‑off |\n|------|------------|-------------------|\n| **Performance** | Mengurangi beban pipeline karena tidak menjalankan job penuh. | API call menambah latency kecil (≈200‑300 ms). |\n| **Developer Experience** | Feedback instan di IDE atau CI config editor. | Memerlukan penanganan error yang tepat (mis. 422 Unprocessable Entity). |\n| **Keamanan** | Hanya memerlukan token dengan scope `repo` atau `admin:repo_hook`. | Token yang terlalu luas dapat disalahgunakan untuk enumerasi file. |\n\n## Best Practices\n\n- **Validasi di CI sebelum merge**: jalankan dry run pada `pull_request_target` untuk memastikan pola tidak menimbulkan false positive.\n- **Cache hasil**: simpan response di artefak cache untuk menghindari duplicate calls dalam satu run.\n- **Rate‑limit awareness**: monitor header `X-RateLimit-Remaining` dan fallback ke exponential backoff.\n- **Gunakan versi API yang stabil**: saat ini `v3` (REST) lebih matang dibandingkan preview GraphQL untuk pola ini.\n\n## Kesimpulan\n\nMengelola custom pattern dry runs lewat REST API memberi kontrol granular pada tim backend untuk memvalidasi konfigurasi tanpa menunggu pipeline lengkap. Dengan mengadopsi pendekatan ini, engineer dapat meningkatkan kecepatan feedback loop, menurunkan biaya compute, dan menjaga konsistensi konfigurasi di seluruh repositori. Namun, penting untuk mengimplementasikan handling error yang robust dan memperhatikan batas rate‑limit agar integrasi tetap reliable.\n",
+    "category": "Backend & Database",
+    "tags": [
+      "GitHub API",
+      "REST API",
+      "Custom Patterns",
+      "CI/CD",
+      "Backend"
+    ],
+    "date": "Desember 9, 2026",
+    "isoDate": "2026-12-09",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWd1RWlLSjF6dVFfaXRoVG9JRFNFclYtaE5LRi1qMnVMUi15dDRnVTAzUzVMcnNCNnN3YVJNQnVCbE9ScVlJWi1uWENWOU95OWVwX0VDT3hQU0xTRlJXcWdxMzhoUWRpQW9CTTZpVVE1aXV5T0FiQUdKSTY5bE5RQU5yQUhPMGRNQXpRQm9HdUhDZVE?oc=5",
+    "sourceName": "The GitHub Blog"
+  },
+  {
     "id": "post-1796779069062",
     "slug": "kenapa-supabase-menarik-investasi-besar-dari-gic-dan-apa-artinya-bagi-developer",
     "title": "Kenapa Supabase Menarik Investasi Besar dari GIC dan Apa Artinya bagi Developer?",
