@@ -1,5 +1,24 @@
 [
   {
+    "id": "post-1796901457574",
+    "slug": "kenapa-jwt-authentication-di-wso2-api-manager-bisa-dilewati",
+    "title": "Kenapa JWT Authentication di WSO2 API Manager Bisa Dilewati?",
+    "summary": "WSO2 API Manager 4.x terpapar CVE-2026-5430 yang memungkinkan bypass autentikasi JWT melalui manipulasi header token.",
+    "content": "## Latar Belakang\nWSO2 API Manager (APIM) dan Gateway menjadi pilihan utama untuk mengelola ribuan API di perusahaan. Pada awal 2026, tim keamanan CISA menambahkan CVE-2026-5430 (WSO2-2026-5328) ke daftar KEV, menandakan **active exploitation** yang memanfaatkan celah bypass autentikasi JWT.\n\n> \"Jika token JWT tidak diverifikasi secara menyeluruh, penyerang dapat menyuntikkan token palsu dan mengakses endpoint yang dilindungi.\"\n\n## Mekanisme Bypass\nCVE ini berakar pada cara **WSO2 Gateway** memproses header `Authorization`. Pada konfigurasi default, gateway mempercayai token yang sudah ter‑decode oleh modul `jwt-authenticator`. Namun, ada jalur kode yang melewati verifikasi tanda tangan ketika header `X-JWT-Assertion` hadir. Contoh kode rentan:\n\n```java\nif (request.getHeader(\"X-JWT-Assertion\") != null) {\n    // Bypass signature verification!\n    token = request.getHeader(\"X-JWT-Assertion\");\n}\n```\n\nPenyerang cukup menambahkan header tersebut dengan payload JWT yang di‑encode tanpa menandatangani, sehingga gateway menganggapnya sah.\n\n## Dampak pada Arsitektur\n- **Privilege Escalation**: Akses ke API internal yang seharusnya terbatas.\n- **Data Leakage**: Informasi sensitif dapat diekstrak melalui endpoint publik.\n- **Service Disruption**: Penyerang dapat memanggil operasi kritis, menurunkan ketersediaan layanan.\n- **Developer Experience (DX) terdegradasi**: Tim harus menambahkan lapisan verifikasi manual, meningkatkan kompleksitas kode.\n\n## Praktik Keamanan yang Direkomendasikan\n1. **Nonaktifkan Header `X-JWT-Assertion`** kecuali memang diperlukan dan pastikan selalu diverifikasi.\n2. **Gunakan JWK Set** untuk memverifikasi tanda tangan secara dinamis.\n3. **Enforce Token Expiry** dan **Audience (aud)** validation.\n4. **Audit Konfigurasi Gateway** secara periodik dengan skrip CI/CD.\n5. **Implementasi Defense‑in‑Depth**: Tambahkan middleware yang memeriksa konsistensi antara `Authorization` dan `X-JWT-Assertion`.\n\n## Langkah Mitigasi Cepat\n| Langkah | Deskripsi |\n|---|---|\n| Update ke WSO2 APIM 4.2.1+ | Versi ini menutup celah dengan menambahkan verifikasi tanda tangan pada semua jalur. |\n| Patch manual | Tambahkan filter custom yang menolak request dengan `X-JWT-Assertion` tanpa signature. |\n| Rotasi kunci JWT | Ganti kunci signing setiap 30 hari untuk membatasi dampak token yang sudah bocor. |\n| Monitoring | Aktifkan alert pada log gateway untuk deteksi header `X-JWT-Assertion` yang tidak biasa. |\n\n## Kesimpulan\nCVE-2026-5430 mengingatkan kita bahwa **desain API gateway harus selalu mengasumsikan bahwa setiap header dapat dimanipulasi**. Dengan menutup jalur bypass, memperkuat verifikasi JWT, dan mengintegrasikan kontrol keamanan ke dalam pipeline CI/CD, tim engineering dapat menjaga integritas layanan tanpa mengorbankan performa atau DX.",
+    "category": "Architecture & Security",
+    "tags": [
+      "WSO2",
+      "JWT",
+      "CVE-2026-5430",
+      "API Security"
+    ],
+    "date": "Desember 10, 2026",
+    "isoDate": "2026-12-10",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xTmIwelotVElvYmFsTGxEZEYyVkRIaEZudlZJWHZHT2hLQ2c4SDBhaDNVamVTRWJnYzlDRHVlQ3EySFZfdDlaeUVjal90cmdDbDRQdG5VVVNDX0dvWFFoNV9UM1dselZQVVZmT2Jsd3U?oc=5",
+    "sourceName": "Rescana"
+  },
+  {
     "id": "post-1796865455193",
     "slug": "kenapa-pemberitahuan-keamanan-kritikal-ini-mengancam-react-19-dan-nextjs",
     "title": "Kenapa Pemberitahuan Keamanan Kritikal Ini Mengancam React 19 dan Next.js?",

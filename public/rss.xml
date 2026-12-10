@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:17:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:17:37 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa JWT Authentication di WSO2 API Manager Bisa Dilewati?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-jwt-authentication-di-wso2-api-manager-bisa-dilewati</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-jwt-authentication-di-wso2-api-manager-bisa-dilewati</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Architecture &amp; Security</category>
+      <description><![CDATA[WSO2 API Manager 4.x terpapar CVE-2026-5430 yang memungkinkan bypass autentikasi JWT melalui manipulasi header token.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Pemberitahuan Keamanan Kritikal Ini Mengancam React 19 dan Next.js?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-pemberitahuan-keamanan-kritikal-ini-mengancam-react-19-dan-nextjs</link>
