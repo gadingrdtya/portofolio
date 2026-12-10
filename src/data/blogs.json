@@ -1,5 +1,24 @@
 [
   {
+    "id": "post-1796865455193",
+    "slug": "kenapa-pemberitahuan-keamanan-kritikal-ini-mengancam-react-19-dan-nextjs",
+    "title": "Kenapa Pemberitahuan Keamanan Kritikal Ini Mengancam React 19 dan Next.js?",
+    "summary": "CMS Critic mengumumkan kerentanan kritikal yang memengaruhi React 19 dan Next.js, memaksa tim dev meninjau patch dan strategi mitigasi.",
+    "content": "## Ringkasan Kerentanan\n\nCMS Critic mengungkapkan bahwa **React\\u00a019** dan **Next.js** versi terbaru mengandung celah XSS berantai yang dapat dieksploitasi melalui komponen yang meng‑render HTML mentah tanpa sanitasi yang memadai.  \n\n> \"Kerentanan ini memungkinkan penyerang menyuntikkan skrip berbahaya pada halaman statis maupun dinamis, memengaruhi ribuan aplikasi produksi.\" – CMS Critic\n\n## Dampak pada Pengalaman Developer (DX)\n\n- **Debugging lebih rumit** – Error muncul di runtime, bukan saat compile‑time.\n- **Performance penalty** – Penambahan sanitasi manual menambah beban render.\n- **Tooling** – Banyak plugin lint tidak mendeteksi pola ini secara otomatis.\n\n## Pilihan Arsitektural: Patch Sekarang vs. Refactor Besar\n\n| Pendekatan | Pro | Kontra |\n|------------|-----|--------|\n| **Patch cepat (upgrade ke React\\u00a019.1 & Next.js\\u00a014.2)** | - Minimal downtime<br>- Mudah di‑rollback | - Hanya menutup vektor serangan spesifik<br>- Masih rentan pada pola serupa |\n| **Refactor ke Server‑Side Rendering (SSR) atau Edge Functions** | - Mengurangi eksposur client‑side<br>- Memanfaatkan CSP secara default | - Perlu perubahan arsitektur<br>- Potensi peningkatan latency |\n\n## Langkah Mitigasi Praktis\n\n1. **Upgrade segera** ke versi yang sudah dipatch (React\\u00a019.1.0, Next.js\\u00a014.2.3).  \n2. **Aktifkan Content‑Security‑Policy (CSP)** di `next.config.js`:\n\n```js\nmodule.exports = {\n  async headers() {\n    return [\n      {\n        source: '/(.*)',\n        headers: [\n          {\n            key: 'Content-Security-Policy',\n            value: \"default-src 'self'; script-src 'self' 'unsafe-inline'; object-src 'none';\"\n          },\n        ],\n      },\n    ];\n  },\n};\n```\n\n3. **Gunakan `dangerouslySetInnerHTML` dengan hati‑hati** – selalu sanitasi input menggunakan library seperti `dompurify`.  \n4. **Tambahkan lint rule khusus** pada ESLint:\n\n```json\n{\n  \"rules\": {\n    \"react/no-danger\": \"error\"\n  }\n}\n```\n\n5. **Audit dependensi** dengan `npm audit` atau `yarn audit` secara rutin.\n\n## Best Practices Jangka Panjang\n\n- **Prefer server‑side rendering** untuk konten yang dapat di‑cache, sehingga skrip tidak pernah dieksekusi di client tanpa kontrol.\n- **Gunakan TypeScript** untuk menandai data yang masuk ke dalam HTML, memaksa developer meninjau tipe sebelum render.\n- **Integrasikan security testing** dalam CI/CD, misalnya dengan `npm audit` + `snyk test` pada setiap pull request.\n\n## Kesimpulan\n\nKerentanan kritikal ini mengingatkan kita bahwa keamanan bukan lagi fase terpisah, melainkan bagian integral dari **developer experience**. Menggabungkan patch cepat, kebijakan CSP, dan refactor arsitektural akan menurunkan risiko sambil menjaga performa aplikasi modern berbasis React dan Next.js.\n",
+    "category": "Frontend Development",
+    "tags": [
+      "React",
+      "Next.js",
+      "Security",
+      "Frontend"
+    ],
+    "date": "Desember 10, 2026",
+    "isoDate": "2026-12-10",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdU1sb0NzNDdTY0NETXdNX2pqRHpXbWdTamdsNFEwQ2Q1Y0dKMDMwY2tEVlctYkFNUkxGS2JkeWFQNElValpkY2ZLc0lvbGhmT19EeFc0a1NJMms0MjZVYy0zVHdDVkdzcklkaGNoT3lvUXFHdzBSUVg1UTVJeHNqcEdpS3dzZHVjUkZfSGpoWWhsLTg?oc=5",
+    "sourceName": "CMS Critic"
+  },
+  {
     "id": "post-1796815048720",
     "slug": "kenapa-mengelola-custom-pattern-dry-runs-via-rest-api-di-github-penting-untuk-backend-engineer",
     "title": "Kenapa Mengelola Custom Pattern Dry Runs via REST API di GitHub Penting untuk Backend Engineer?",

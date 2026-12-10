@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:17:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:17:35 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Pemberitahuan Keamanan Kritikal Ini Mengancam React 19 dan Next.js?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-pemberitahuan-keamanan-kritikal-ini-mengancam-react-19-dan-nextjs</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-pemberitahuan-keamanan-kritikal-ini-mengancam-react-19-dan-nextjs</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Frontend Development</category>
+      <description><![CDATA[CMS Critic mengumumkan kerentanan kritikal yang memengaruhi React 19 dan Next.js, memaksa tim dev meninjau patch dan strategi mitigasi.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Mengelola Custom Pattern Dry Runs via REST API di GitHub Penting untuk Backend Engineer?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-mengelola-custom-pattern-dry-runs-via-rest-api-di-github-penting-untuk-backend-engineer</link>
