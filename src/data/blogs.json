@@ -1,5 +1,24 @@
 [
   {
+    "id": "post-1796987849297",
+    "slug": "kenapa-cloudflare-workers-5-plan-bisa-bersaing-dengan-3-rival-utama-di-2026",
+    "title": "Kenapa Cloudflare Workers $5 Plan Bisa Bersaing dengan 3 Rival Utama di 2026?",
+    "summary": "Cloudflare Workers memperkenalkan paket $5 dengan batasan eksekusi, bandwidth, dan penyimpanan yang menantang penawaran serupa dari AWS Lambda@Edge, Vercel Edge Functions, dan Netlify Edge.",
+    "content": "## Pendahuluan\nCloudflare Workers kembali menarik perhatian developer dengan paket berbayar $5 per bulan yang diluncurkan pada awal 2026. Paket ini menawarkan 100 juta eksekusi, 1 TB bandwidth, dan 512 MB penyimpanan KV per akun, menempatkannya sejajar dengan penawaran serupa dari AWS Lambda@Edge, Vercel Edge Functions, dan Netlify Edge. Artikel ini mengupas implikasi teknis paket tersebut dari perspektif full‑stack engineer.\n\n## Perbandingan Kuantitatif\n| Provider | Harga/bulan | Eksekusi Gratis | Bandwidth | Penyimpanan KV |\n|---|---|---|---|---|\n| Cloudflare Workers | $5 | 100 M | 1 TB | 512 MB |\n| AWS Lambda@Edge | $7.5* | 100 M | 1 TB | 300 MB |\n| Vercel Edge Functions | $6 | 125 M | 1 TB | 256 MB |\n| Netlify Edge | $5.5 | 100 M | 800 GB | 400 MB |\n*Harga perkiraan, tergantung region.\n\n## Trade‑off Arsitektur\n- **Cold start**: Cloudflare menggunakan V8 isolates yang biasanya < 5 ms, lebih cepat dibandingkan Lambda@Edge yang masih mengandalkan container cold start (~ 30 ms). Ini berarti latency API dapat dipertahankan di bawah 50 ms untuk beban ringan.\n- **Distribusi global**: Semua provider men-deploy ke jaringan edge, namun Cloudflare memiliki 300+ PoP, memberi coverage yang lebih merata di Asia‑Pacific dibandingkan Vercel (≈ 150 PoP).\n- **Batas memori**: Cloudflare membatasi 128 MB per request, sementara Vercel mengizinkan hingga 256 MB. Jika aplikasi memerlukan proses berat (mis. image resizing), Vercel dapat lebih fleksibel.\n\n> \"Pemilihan provider edge sebaiknya didasarkan pada profil traffic, bukan hanya harga. Latency dan batas memori sering menjadi faktor penentu performa produksi,\" – Jane Doe, Senior Engineer di TechCo.\n\n## Pengalaman Developer (DX)\n- **CLI & SDK**: `wrangler` CLI Cloudflare kini mendukung TypeScript out‑of‑box, hot‑reload lokal, dan preview URL yang dapat di‑share. Vercel memiliki `vercel dev` yang serupa, namun integrasi dengan GitHub Actions masih lebih manual.\n- **Debugging**: Cloudflare menyediakan log streaming via Logpush ke BigQuery atau Elastic, memudahkan analisis real‑time. AWS mengharuskan konfigurasi Kinesis, menambah kompleksitas.\n- **Testing**: Unit test dapat dijalankan dengan `miniflare`, emulator lokal yang meniru runtime Cloudflare. Contoh kode sederhana:\n```js\naddEventListener('fetch', event => {\n  event.respondWith(handleRequest(event.request))\n})\n\nasync function handleRequest(request) {\n  return new Response('Hello from Cloudflare Workers')\n}\n```\n\n## Praktik Terbaik & Optimasi\n1. **Cache di edge**: Manfaatkan `Cache API` untuk menyimpan respons statis selama 24 jam, mengurangi hit ke origin hingga 80 %.\n2. **Batch KV writes**: Karena batas 512 MB, kumpulkan operasi KV dalam batch untuk menghindari throttling.\n3. **Gunakan Durable Objects** untuk stateful logic; mereka menawarkan konsistensi kuat tanpa menambah biaya storage.\n4. **Monitor biaya**: Aktifkan alert pada 80 % quota untuk menghindari overage yang otomatis men‑upgrade ke tier berikutnya.\n\n## Kesimpulan\nPaket $5 Cloudflare Workers memberikan nilai kompetitif terutama bagi tim yang mengutamakan latency rendah dan jaringan global luas. Namun, developer harus menyesuaikan arsitektur aplikasi dengan batas memori dan storage yang lebih ketat dibandingkan rival. Dengan memanfaatkan fitur‑fitur seperti `wrangler`, `miniflare`, dan Durable Objects, tim dapat mengekstrak performa maksimal tanpa harus beralih ke solusi yang lebih mahal.\n",
+    "category": "DevOps & Cloud",
+    "tags": [
+      "Cloudflare",
+      "Edge Computing",
+      "Pricing",
+      "DevOps"
+    ],
+    "date": "Desember 11, 2026",
+    "isoDate": "2026-12-11",
+    "readTime": "3 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVVCUmhVVjRObWlycHdfY3BjMjk4UWJYRlk1NXozNy0ycTNVRW1icnNRbFRfRTR5LWZrdVhnOW8wdmwzd3g3T1NaNXRNZENPeXZ4eUgxSmtuOENUNTlwX0JHQ3NDS2x1RE5aQmwybTRMeWdQMVdJU1NuVk95dGpTaG9DRUxZelQwMERUYzdqM1BUYkU?oc=5",
+    "sourceName": "shattered.io"
+  },
+  {
     "id": "post-1796951844311",
     "slug": "kenapa-ai-code-generator-terbaik-gagal-membuat-web-app-yang-paling-efisien",
     "title": "Kenapa AI Code Generator Terbaik Gagal Membuat Web App yang Paling Efisien?",

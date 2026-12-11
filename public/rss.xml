@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:17:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:17:29 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Cloudflare Workers $5 Plan Bisa Bersaing dengan 3 Rival Utama di 2026?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-cloudflare-workers-5-plan-bisa-bersaing-dengan-3-rival-utama-di-2026</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-cloudflare-workers-5-plan-bisa-bersaing-dengan-3-rival-utama-di-2026</guid>
+      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
+      <category>DevOps &amp; Cloud</category>
+      <description><![CDATA[Cloudflare Workers memperkenalkan paket $5 dengan batasan eksekusi, bandwidth, dan penyimpanan yang menantang penawaran serupa dari AWS Lambda@Edge, Vercel Edge Functions, dan Netlify Edge.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa AI Code Generator Terbaik Gagal Membuat Web App yang Paling Efisien?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-ai-code-generator-terbaik-gagal-membuat-web-app-yang-paling-efisien</link>
