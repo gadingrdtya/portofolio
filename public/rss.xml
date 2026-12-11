@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:17:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:17:24 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa AI Code Generator Terbaik Gagal Membuat Web App yang Paling Efisien?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-ai-code-generator-terbaik-gagal-membuat-web-app-yang-paling-efisien</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-ai-code-generator-terbaik-gagal-membuat-web-app-yang-paling-efisien</guid>
+      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
+      <category>AI &amp; Developer Tools</category>
+      <description><![CDATA[Penulis menguji Claude Code, Codex, dan Google Antigravity pada proyek web yang sama; hasilnya mengungkap trade‑off performa, DX, dan arsitektur yang tak terduga.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa JWT Authentication di WSO2 API Manager Bisa Dilewati?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-jwt-authentication-di-wso2-api-manager-bisa-dilewati</link>
