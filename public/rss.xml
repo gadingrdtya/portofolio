@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:17:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:17:30 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Gemini 4 Neon Tool-Calling Loop di Node.js Mengubah Cara Kita Bangun API AI?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-gemini-4-neon-tool-calling-loop-di-nodejs-mengubah-cara-kita-bangun-api-ai</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-gemini-4-neon-tool-calling-loop-di-nodejs-mengubah-cara-kita-bangun-api-ai</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[Gemini 4 Neon memperkenalkan tool‑calling loop di Node.js, memungkinkan integrasi AI yang dinamis, lebih cepat, dan lebih mudah dikelola dalam backend modern.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Cloudflare Workers $5 Plan Bisa Bersaing dengan 3 Rival Utama di 2026?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-cloudflare-workers-5-plan-bisa-bersaing-dengan-3-rival-utama-di-2026</link>
