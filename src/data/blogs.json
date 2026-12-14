@@ -1,5 +1,25 @@
 [
   {
+    "id": "post-1797211054309",
+    "slug": "kenapa-container-docker-gratis-ini-mengubah-cara-backup-home-server-anda",
+    "title": "Kenapa Container Docker Gratis Ini Mengubah Cara Backup Home Server Anda?",
+    "summary": "Sebuah container Docker gratis memisahkan backup home server menjadi multi‑lokasi, meningkatkan resilensi dan mengurangi kompleksitas manajemen.",
+    "content": "## Pendahuluan\n\nHome server pribadi sering menjadi tempat penyimpanan data penting, namun kebanyakan pengguna mengandalkan satu titik backup. Artikel ini membahas bagaimana sebuah container Docker gratis mengatasi masalah tersebut, memberikan arsitektur yang lebih resilient, dan apa implikasinya bagi developer yang mengelola infrastruktur kecil hingga menengah.\n\n## Masalah Tradisional\n\n- **Single point of failure**: Semua backup disimpan di satu drive atau NAS, sehingga kegagalan hardware mengakibatkan kehilangan total.\n- **Manajemen manual**: Skrip backup ad‑hoc sulit dipelihara, terutama ketika menambah target baru (misalnya cloud bucket atau remote server).\n- **Kurangnya observabilitas**: Tanpa logging terpusat, kegagalan backup sering tidak terdeteksi sampai data dibutuhkan.\n\n> \"Saya dulu menyimpan semua backup di satu folder, sampai satu kali hard‑drive mati dan semua data hilang.\" – kutipan dari artikel MakeUseOf.\n\n## Solusi Container Docker Gratis\n\nSebuah proyek open‑source menyediakan image Docker yang secara otomatis menyalin backup ke beberapa tujuan: lokal, S3‑compatible storage, dan remote SSH. Keunggulan utama:\n\n1. **Konfigurasi deklaratif** melalui file `docker-compose.yml` atau variabel lingkungan.\n2. **Scheduler built‑in** menggunakan `cron` di dalam container, mengurangi kebutuhan cron host.\n3. **Healthcheck** yang mengirim status ke Prometheus atau Grafana, memperbaiki observabilitas.\n\n## Arsitektur dan Trade‑off\n\n| Aspek | Pendekatan Tradisional | Container Docker Gratis |\n|-------|------------------------|--------------------------|\n| Skalabilitas | Terbatas pada satu host | Multi‑target, mudah ditambah |\n| Overhead | Skrip ringan, tapi rawan error | Image ~30 MB, overhead minimal |\n| Keamanan | Bergantung pada script manual | Isolasi container, secret management via Docker secrets |\n| Monitoring | Manual log review | Integrated healthcheck & metrics |\n\n**Trade‑off**: Menambahkan lapisan container berarti menambah satu titik kegagalan (Docker daemon). Namun, dengan strategi restart otomatis dan penyebaran di host terpisah, risiko ini dapat diminimalkan.\n\n## Implementasi Praktis\n\nBerikut contoh `docker-compose.yml` yang dapat langsung dijalankan:\n\n```yaml\nversion: '3.8'\nservices:\n  backup:\n    image: ghcr.io/example/home-backup:latest\n    restart: unless-stopped\n    environment:\n      - BACKUP_SOURCE=/data\n      - S3_ENDPOINT=https://s3.amazonaws.com\n      - S3_BUCKET=my-backup-bucket\n      - S3_ACCESS_KEY=${S3_ACCESS_KEY}\n      - S3_SECRET_KEY=${S3_SECRET_KEY}\n    volumes:\n      - /mnt/home:/data:ro\n    healthcheck:\n      test: [\"CMD\", \"curl\", \"-f\", \"http://localhost:8080/health\"]\n      interval: 5m\n      timeout: 10s\n      retries: 3\n```\n\nLangkah selanjutnya:\n\n- Simpan file di direktori `home-backup/`.\n- Jalankan `docker compose up -d`.\n- Pantau status via `docker logs home-backup_backup` atau integrasikan dengan Grafana.\n\n## Dampak pada Developer Experience (DX) dan Performansi\n\n- **DX meningkat**: Semua konfigurasi berada di satu file, memudahkan onboarding tim.\n- **Performansi terjaga**: Backup dijalankan dalam container terisolasi, tidak mengganggu beban utama server.\n- **CI/CD friendly**: Container dapat dipanggil dalam pipeline GitHub Actions untuk verifikasi backup sebelum merge.\n\n## Kesimpulan\n\nMenggunakan container Docker gratis untuk backup home server mengubah paradigma dari \"single point of failure\" menjadi arsitektur multi‑lokasi yang terukur. Bagi developer, solusi ini menawarkan deklarasi yang bersih, observabilitas terintegrasi, dan kemudayaan integrasi ke workflow CI/CD. Meskipun menambah satu lapisan abstraksi, manfaat resilensi, keamanan, dan kemudahan manajemen jauh melebihi biaya operasionalnya.\n",
+    "category": "DevOps & Cloud",
+    "tags": [
+      "Docker",
+      "Backup",
+      "Home Server",
+      "DevOps",
+      "CI/CD"
+    ],
+    "date": "Desember 14, 2026",
+    "isoDate": "2026-12-14",
+    "readTime": "3 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjJvRzBRVWJ1QTNDR3dWSDhfYlVTYTZUbFhwU1ZhaWxiNlVFVEhyR1QxQnVEVl9kVDNJMTd6dW0zYUo1TEU3UnR6UkNoOGVWd2dnNlpkMnZrTGZ6MWY1eFZFWXJRdGNLanNmcnZpSDJTLUlxQmVXNk1rYUpuUzlVbi1ZVlFrTllUbW8tUmxtaw?oc=5",
+    "sourceName": "MakeUseOf"
+  },
+  {
     "id": "post-1797160644812",
     "slug": "kenapa-decision-models-di-github-copilot-mengubah-cara-kita-menulis-kode",
     "title": "Kenapa Decision Models di GitHub Copilot Mengubah Cara Kita Menulis Kode?",
