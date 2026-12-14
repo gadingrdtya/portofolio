@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:17:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:17:26 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Menggunakan HWiNFO REST API untuk Log Sensor Lebih Efisien daripada File CSV?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-menggunakan-hwinfo-rest-api-untuk-log-sensor-lebih-efisien-daripada-file-csv</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-menggunakan-hwinfo-rest-api-untuk-log-sensor-lebih-efisien-daripada-file-csv</guid>
+      <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[HWiNFO kini dapat mengekspor data sensor lewat REST API dalam 12 langkah, memudahkan integrasi backend real‑time dan mengurangi overhead penyimpanan CSV.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Container Docker Gratis Ini Mengubah Cara Backup Home Server Anda?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-container-docker-gratis-ini-mengubah-cara-backup-home-server-anda</link>
