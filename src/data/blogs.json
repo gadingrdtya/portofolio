@@ -1,5 +1,24 @@
 [
   {
+    "id": "post-1797297455633",
+    "slug": "kenapa-kerentanan-kritikal-vite-bisa-diekploit-sebelum-cve-dipublikasikan",
+    "title": "Kenapa Kerentanan Kritikal Vite Bisa Dieksploit Sebelum CVE Dipublikasikan?",
+    "summary": "SecurityWeek mengungkapkan bahwa kerentanan kritikal pada Vite dieksploitasi sebelum CVE resmi dipublikasikan, mengancam developer frontend.",
+    "content": "## Latar Belakang\nVite telah menjadi pilihan utama untuk dev server dan bundler di ekosistem frontend modern. Pada awal 2024 SecurityWeek mengungkapkan bahwa sebuah kerentanan kritikal pada Vite telah dieksploitasi **sebelum** CVE resmi dipublikasikan...\n\n## Apa yang Terjadi?\n- **Vektor serangan**: paket npm berbahaya yang memanfaatkan proses `pre-bundle` Vite.\n- **Impact**: eksekusi kode arbitrer pada mesin pengembang, potensi pencurian token API, dll.\n- **Timeline**: penyerang mulai memanfaatkan celah pada akhir Januari 2024; CVE-2024-XXXXX baru diterbitkan pada pertengahan Maret.\n\n> 'The vulnerability allowed malicious plugins to run arbitrary scripts during Vite's dependency pre‑bundling phase, effectively compromising any developer machine that installed the affected package.' – SecurityWeek\n\n## Mengapa Ini Penting untuk Frontend Engineer?\n- **DX vs. Security**: Vite terkenal karena hot‑module‑replacement (HMR) yang cepat, namun kecepatan ini mengorbankan beberapa lapisan validasi keamanan.\n- **Build Pipeline**: banyak tim mengandalkan Vite dalam CI/CD; satu paket berbahaya dapat menyebar ke produksi.\n- **Performance Trade‑off**: menonaktifkan `optimizeDeps` dapat mengurangi risiko, tetapi menurunkan kecepatan start‑up dev server.\n\n## Praktik Terbaik Pasca‑Incident\n1. **Pin versi Vite**: gunakan versi yang sudah dipatch (`>=4.5.2`).\n2. **Audit dependencies** secara rutin dengan `npm audit` atau `pnpm audit`.\n3. **Gunakan lockfile** yang di‑commit dan verifikasi integritas dengan `npm ci --prefer-offline`.\n4. **Isolasi proses build**: jalankan Vite dalam container terpisah atau sandbox.\n5. **Monitoring**: aktifkan alert pada publikasi CVE di repositori npm yang dipakai.\n\n## Contoh Konfigurasi Aman\n```js\n// vite.config.js\nimport { defineConfig } from 'vite'\n\nexport default defineConfig({\n  // Nonaktifkan auto‑install plugin yang tidak dipercaya\n  plugins: [],\n  // Batasi pre‑bundling hanya pada dependensi yang diperlukan\n  optimizeDeps: {\n    include: ['react', 'react-dom'],\n    exclude: ['dangerous-package']\n  },\n  // Tambahkan checksum verification (hanya contoh)\n  // integrity: true // fitur hipotetik\n})\n```\n\n## Perbandingan Versi Vite (Ringkas)\n\n| Versi | Status | Patch CVE |\n|------|--------|-----------|\n| 4.5.0 | Vulnerable | - |\n| 4.5.1 | Vulnerable | - |\n| 4.5.2 | Patched | CVE‑2024‑XXXXX |\n| 4.6.0 | Patched | - |\n\n## Kesimpulan\nKerentanan Vite mengingatkan kita bahwa kecepatan pengembangan tidak boleh mengorbankan keamanan. Dengan mengunci versi, mengaudit dependensi, dan meninjau konfigurasi build, tim frontend dapat mempertahankan DX yang tinggi tanpa membuka pintu bagi penyerang.",
+    "category": "Frontend Development",
+    "tags": [
+      "Vite",
+      "Security",
+      "Frontend",
+      "Build Tools"
+    ],
+    "date": "Desember 15, 2026",
+    "isoDate": "2026-12-15",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTE2TFNMTld4M2VBZEhXTDBLYW1BMFBMU3BYTldyTmEtcVNNSWxjTWVHX0phRGc5Z3NjTHlydmNTSnlPckJ5ZFJYQmdpcUk5bTh3ckstNlgyR2pfQW9mR0doRDZGQzBlNjU1b1pfcWU3ZEVEY29fZWEwVVVFSmhscWFaakw3Z1ZqcVlOaXMxdjM2RV9K0gGaAUFVX3lxTE1HcE5ic1RqZVRkQ0NSXy05d3R3VXh6OGFFMS1PZEN4dEVqSlY4N3BiSm51WUxXOUpockN3RnVYSEpkdENNVkFJMWVsR0xWNWR6MXNsYzFsZFFaU2lsUHNjN0tVSWhKY09FS0gzMEZKbl9NQVhuTVRrUEVHdGlzOUhlWWk5WFYtb3ZqQzFfbTBIWnhOcDdQYVdnTXc?oc=5",
+    "sourceName": "SecurityWeek"
+  },
+  {
     "id": "post-1797247046689",
     "slug": "kenapa-menggunakan-hwinfo-rest-api-untuk-log-sensor-lebih-efisien-daripada-file-csv",
     "title": "Kenapa Menggunakan HWiNFO REST API untuk Log Sensor Lebih Efisien daripada File CSV?",

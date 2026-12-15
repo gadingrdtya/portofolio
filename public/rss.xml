@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:17:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:17:35 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Kerentanan Kritikal Vite Bisa Dieksploit Sebelum CVE Dipublikasikan?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-kerentanan-kritikal-vite-bisa-diekploit-sebelum-cve-dipublikasikan</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-kerentanan-kritikal-vite-bisa-diekploit-sebelum-cve-dipublikasikan</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Frontend Development</category>
+      <description><![CDATA[SecurityWeek mengungkapkan bahwa kerentanan kritikal pada Vite dieksploitasi sebelum CVE resmi dipublikasikan, mengancam developer frontend.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Menggunakan HWiNFO REST API untuk Log Sensor Lebih Efisien daripada File CSV?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-menggunakan-hwinfo-rest-api-untuk-log-sensor-lebih-efisien-daripada-file-csv</link>
