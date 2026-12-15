@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:17:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:17:50 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Serangan Siber Mengancam Agen Pemerintah dan Bagaimana Arsitektur Web yang Aman Dapat Mencegahnya?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-serangan-siber-mengancam-agen-pemerintah-dan-bagaimana-arsitektur-web-yang-aman-dapat-mencegahnya</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-serangan-siber-mengancam-agen-pemerintah-dan-bagaimana-arsitektur-web-yang-aman-dapat-mencegahnya</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Architecture &amp; Security</category>
+      <description><![CDATA[Agen negara bagian kehilangan grant keamanan setelah serangan siber. Artikel ini mengupas arsitektur web yang tahan serangan, praktik terbaik, dan trade‑off bagi developer.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Kerentanan Kritikal Vite Bisa Dieksploit Sebelum CVE Dipublikasikan?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-kerentanan-kritikal-vite-bisa-diekploit-sebelum-cve-dipublikasikan</link>
