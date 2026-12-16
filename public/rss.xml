@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:17:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:17:26 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Neon Lebih Murah tapi Supabase Lebih Powerful untuk Backend Modern?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-neon-lebih-murah-tapi-supabase-lebih-powerful-untuk-backend-modern</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-neon-lebih-murah-tapi-supabase-lebih-powerful-untuk-backend-modern</guid>
+      <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
+      <category>DevOps &amp; Cloud</category>
+      <description><![CDATA[Neon tawarkan $0.106 per CU‑Hour, sementara Supabase Pro $25 per bulan; artikel ulas trade‑off biaya, performa, dan DX bagi developer.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Kimi K3.1 Pro di GitHub Copilot Bisa Mengubah Cara Kita Menulis Kode?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-kimi-k3-1-pro-di-github-copilot-bisa-mengubah-cara-kita-menulis-kode</link>
