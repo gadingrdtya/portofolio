@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:17:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:17:37 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Menggunakan REST API untuk Unduh Lisensi GitHub Enterprise Server Lebih Efisien?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-menggunakan-rest-api-untuk-unduh-lisensi-github-enterprise-server-lebih-efisien</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-menggunakan-rest-api-untuk-unduh-lisensi-github-enterprise-server-lebih-efisien</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[GitHub Enterprise Server kini menyediakan endpoint REST API untuk mengunduh lisensi, memudahkan otomatisasi provisioning dan integrasi CI/CD.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Neon Lebih Murah tapi Supabase Lebih Powerful untuk Backend Modern?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-neon-lebih-murah-tapi-supabase-lebih-powerful-untuk-backend-modern</link>
