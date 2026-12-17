@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:17:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:17:29 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Exploit Vite Bug Bisa Tanam Backdoor pada AI Code Generator?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-exploit-vite-bug-bisa-tanam-backdoor-pada-ai-code-generator</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-exploit-vite-bug-bisa-tanam-backdoor-pada-ai-code-generator</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Frontend Development</category>
+      <description><![CDATA[Penyerang memanfaatkan celah kritis Vite untuk menyisipkan backdoor yang menargetkan model AI Claude Code dan Codex, mengancam pipeline build frontend.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Menggunakan REST API untuk Unduh Lisensi GitHub Enterprise Server Lebih Efisien?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-menggunakan-rest-api-untuk-unduh-lisensi-github-enterprise-server-lebih-efisien</link>
