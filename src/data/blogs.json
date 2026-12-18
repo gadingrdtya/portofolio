@@ -1,5 +1,23 @@
 [
   {
+    "id": "post-1797556649749",
+    "slug": "kenapa-api-rate-limiting-menjadi-tantangan-utama-bagi-backend-engineer",
+    "title": "Kenapa API Rate Limiting Menjadi Tantangan Utama bagi Backend Engineer?",
+    "summary": "API rate limiting kini menjadi fokus utama; strategi teknis dan praktik compliance membantu menjaga performa dan keamanan.",
+    "content": "## Mengapa Rate Limiting Penting untuk API Anda?\n\nRate limiting bukan sekadar mekanisme melindungi server dari overload, melainkan fondasi arsitektur yang memengaruhi **developer experience (DX)**, **latensi**, dan **keamanan**. Pada era microservices dan SaaS, batasan kuota per client menjadi titik kritis yang harus dikelola secara terprogram.\n\n### Trade‑off Arsitektural\n\n| Pendekatan | Kelebihan | Kekurangan | Contoh Implementasi |\n|------------|----------|------------|---------------------|\n| **Token Bucket** | Menyediakan burst traffic, mudah di‑tuning | Memerlukan penyimpanan state per client | Redis `INCR` + TTL |\n| **Leaky Bucket** | Menjaga aliran konstan, cocok untuk streaming | Tidak fleksibel untuk burst | Nginx `limit_req_zone` |\n| **Fixed Window** | Sederhana, stateless bila menggunakan cache | Spike traffic pada batas jendela | Memcached counter |\n| **Sliding Window Log** | Akurasi tinggi, menghindari burst | Overhead penyimpanan log per request | DynamoDB TTL table |\n\n> *“Pemilihan algoritma rate limiting harus selaras dengan pola traffic aplikasi; tidak ada solusi satu ukuran untuk semua.”* – Senior Engineer, Baidu AI Cloud\n\n### Implementasi Praktis di Node.js\n\n```js\n// contoh middleware Express dengan token bucket di Redis\nconst redis = require('redis');\nconst client = redis.createClient();\n\nfunction rateLimiter(req, res, next) {\n  const key = `rl:${req.ip}`;\n  const limit = 100; // request per menit\n  client.multi()\n    .incr(key)\n    .expire(key, 60)\n    .exec((err, [count]) => {\n      if (err) return next(err);\n      if (count > limit) {\n        res.set('Retry-After', 60);\n        return res.status(429).json({error: \"Too Many Requests\"});\n      }\n      next();\n    });\n}\napp.use(rateLimiter);\n```\n\nMiddleware di atas memberikan **feedback** yang jelas kepada client melalui header `Retry-After`, meningkatkan transparansi dan mengurangi retry loops yang membebani server.\n\n### Compliance & Audit\n\n1. **Logging terpusat** – Simpan metadata request (IP, endpoint, timestamp) ke sistem log terstruktur (ELK, Loki).  \n2. **Alerting** – Buat threshold pada jumlah penolakan (429) untuk mendeteksi potensi abuse atau DDoS.  \n3. **Policy as Code** – Definisikan batasan dalam file YAML/JSON yang dapat diproses CI/CD, memastikan konsistensi lintas lingkungan.\n\n### Pengaruh pada Developer Experience\n\n- **Predictable Errors**: Dengan kode status 429 dan header `Retry-After`, client library dapat otomatis melakukan exponential backoff.\n- **Self‑service Quota Dashboard**: Menyediakan UI bagi tim internal untuk memantau penggunaan API, mengurangi tiket support.\n- **Testing**: Simulasi rate limit di environment staging menggunakan mock server, memastikan aplikasi menangani throttling sebelum produksi.\n\n### Tips Optimasi\n\n- **Cache hasil**: Untuk endpoint yang berat, gunakan CDN atau edge cache sehingga request tidak selalu mencapai origin.\n- **Granular Limits**: Terapkan batas berbeda per endpoint (misal, `/search` lebih ketat dibanding `/status`).\n- **Dynamic Scaling**: Integrasikan dengan autoscaler; ketika limit tercapai, sistem dapat menambah instance untuk menurunkan tekanan.\n\n### Kesimpulan\n\nRate limiting bukan lagi fitur opsional. Dengan memilih algoritma yang tepat, mengintegrasikan logging & alerting, serta menyediakan mekanisme feedback yang jelas, tim backend dapat menjaga **ketersediaan**, **keamanan**, dan **kualitas layanan** tanpa mengorbankan kecepatan pengembangan. Praktik ini menjadi bagian integral dari arsitektur modern, terutama pada platform yang melayani ribuan klien secara bersamaan.",
+    "category": "Architecture & Security",
+    "tags": [
+      "API",
+      "Rate Limiting",
+      "Backend Architecture"
+    ],
+    "date": "Desember 18, 2026",
+    "isoDate": "2026-12-18",
+    "readTime": "3 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zc2FCNjBqbF9fbllYQ1VlUm04VURiQU5WeWRCdkZMazFmV0o0OFZNS3hQd3pfbTZiZVFPbjhpN0xod0c5RzR4VHlmcUpzVmctMXpvUDFpcw?oc=5",
+    "sourceName": "Baidu AI Cloud"
+  },
+  {
     "id": "post-1797506249878",
     "slug": "kenapa-exploit-vite-bug-bisa-tanam-backdoor-pada-ai-code-generator",
     "title": "Kenapa Exploit Vite Bug Bisa Tanam Backdoor pada AI Code Generator?",
