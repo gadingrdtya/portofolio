@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:17:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:17:35 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa PostgreSQL 19 di Cloud SQL Mengubah Cara Kita Mengelola Database di Cloud?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-postgresql-19-di-cloud-sql-mengubah-cara-kita-mengelola-database-di-cloud</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-postgresql-19-di-cloud-sql-mengubah-cara-kita-mengelola-database-di-cloud</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[Google Cloud meluncurkan PostgreSQL 19 di Cloud SQL dengan fitur performa tinggi, keamanan terintegrasi, dan tooling yang mempermudah migrasi serta pengelolaan skala besar.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Kerentanan PickBucket di Supabase Storage Harus Dianggap Ancaman Serius Bagi Developer?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-kerentanan-pickbucket-di-supabase-storage-harus-dianggap-ancaman-serius-bagi-developer</link>
