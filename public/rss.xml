@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:17:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:17:34 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Serangan Siber Membuat Agen Pemerintah Gagal Dapatkan Dana Keamanan Web?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-serangan-siber-membuat-agen-pemerintah-gagal-dapatkan-dana-keamanan-web</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-serangan-siber-membuat-agen-pemerintah-gagal-dapatkan-dana-keamanan-web</guid>
+      <pubDate>Sun, 20 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Architecture &amp; Security</category>
+      <description><![CDATA[Laporan Seattle Times mengungkap banyak agensi negara kehilangan hibah keamanan web akibat serangan siber, memaksa tim developer meninjau kembali arsitektur dan praktik keamanan mereka.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Devtop Bisa Menjalankan Laravel, Queue, Scheduler, dan Vite Hanya Dengan Satu Tombol di Mac?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-devtop-bisa-menjalankan-laravel-queue-scheduler-dan-vite-hanya-dengan-satu-tombol-di-mac</link>
