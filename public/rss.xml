@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:17:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:17:38 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa tedious 20.6.0 Membawa Native SQL Server Vector Support ke Node.js?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-tedious-2060-membawa-native-sql-server-vector-support-ke-nodejs</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-tedious-2060-membawa-native-sql-server-vector-support-ke-nodejs</guid>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[tedious 20.6.0 menambahkan dukungan native untuk tipe data Vector di SQL Server, memungkinkan query analitik lebih cepat langsung dari Node.js.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Membuat Aplikasi Mobile dalam 90 Menit dengan Expo + Supabase Bisa Mengoptimalkan Workflow DevOps?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-membuat-aplikasi-mobile-dalam-90-menit-dengan-expo-supabase-bisa-mengoptimalkan-workflow-devops</link>
