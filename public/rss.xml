@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:17:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:17:29 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Plugin TypeScript Memungkinkan Validasi SQL Import?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-plugin-typescript-memungkinkan-validasi-sql-import</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-plugin-typescript-memungkinkan-validasi-sql-import</guid>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Frontend Development</category>
+      <description><![CDATA[Plugin baru memungkinkan TypeScript memeriksa file SQL yang di‑import, memberi type‑checking pada query di waktu kompilasi, meningkatkan DX dan mengurangi bug runtime.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa tedious 20.6.0 Membawa Native SQL Server Vector Support ke Node.js?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-tedious-2060-membawa-native-sql-server-vector-support-ke-nodejs</link>

@@ -1,5 +1,25 @@
 [
   {
+    "id": "post-1797938249613",
+    "slug": "kenapa-plugin-typescript-memungkinkan-validasi-sql-import",
+    "title": "Kenapa Plugin TypeScript Memungkinkan Validasi SQL Import?",
+    "summary": "Plugin baru memungkinkan TypeScript memeriksa file SQL yang di‑import, memberi type‑checking pada query di waktu kompilasi, meningkatkan DX dan mengurangi bug runtime.",
+    "content": "## Pendahuluan\\n\\nPlugin terbaru yang diumumkan oleh Buttondown memungkinkan TypeScript melakukan pemeriksaan tipe pada file SQL yang di‑import langsung ke dalam kode JavaScript/TypeScript. Dengan menambahkan deklarasi tipe pada query, developer dapat menangkap kesalahan sintaks atau ketidaksesuaian skema pada waktu kompilasi, bukan saat runtime.\\n\\n## Bagaimana Plugin Bekerja\\n\\n- Plugin mengekstrak string SQL dari `import` statement, misalnya `import query from './user.sql'`.\\n- Menggunakan parser SQL (seperti `pgsql-ast-parser`) untuk membangun AST.\\n- AST dibandingkan dengan definisi tipe yang di‑generate secara otomatis (misalnya `type User = { id: number; name: string }`).\\n- TypeScript kemudian meng‑inject tipe tersebut ke dalam modul virtual, sehingga IDE dan `tsc` dapat melakukan type‑checking.\\n\\n```ts\\nimport getUser from './queries/getUser.sql';\\n\\n// TypeScript akan menandai error jika kolom yang dipanggil tidak ada\\nconst user: User = await db.query(getUser, [userId]);\\n```\\n\\n> 'Dengan plugin ini, kesalahan query yang biasanya baru terdeteksi di produksi dapat tertangkap pada tahap compile.'\\n\\n## Manfaat untuk Developer Experience (DX)\\n\\n- **Deteksi dini**: Mengurangi bug runtime yang disebabkan oleh perubahan skema database.\\n- **Auto‑completion**: IDE menampilkan properti tabel secara otomatis, mempercepat penulisan kode.\\n- **Single source of truth**: Skema didefinisikan sekali di file `.sql` dan langsung tersedia sebagai tipe.\\n- **Integrasi CI**: Pipeline CI dapat gagal jika query tidak valid, meningkatkan kualitas kode.\\n\\n## Trade‑off & Pertimbangan\\n\\n| Aspek | Pro | Kontra |\\n|------|-----|--------|\\n| Performansi Build | Tidak menambah beban runtime, semua proses di compile time. | Proses parsing SQL menambah waktu kompilasi, terutama pada proyek besar dengan ribuan query. |\\n| Kompleksitas Setup | Hanya menambahkan satu devDependency dan konfigurasi `tsconfig.json`. | Memerlukan konfigurasi linting khusus agar file `.sql` tidak diproses oleh loader lain. |\\n| Fleksibilitas | Mendukung hampir semua dialek SQL yang dapat diparse oleh parser yang dipilih. | Jika menggunakan fitur vendor‑spesifik yang tidak didukung parser, tipe tidak dapat di‑generate secara otomatis. |\\n\\n### Tips Mengurangi Overhead\\n\\n- **Cache AST**: Aktifkan caching pada plugin sehingga file yang tidak berubah tidak diparse ulang.\\n- **Selective Import**: Hanya import file `.sql` yang memang diperlukan di layer data access, bukan di UI.\\n- **Parallel Build**: Manfaatkan `tsc --build` dengan proyek terpisah untuk mempercepat kompilasi.\\n\\n## Contoh Implementasi di Frontend Stack Modern\\n\\n```ts\\n// src/api/user.ts\\nimport getUserSql from '@/sql/getUser.sql';\\n\\nexport async function fetchUser(id: number) {\\n  const result = await fetch('/api/query', {\\n    method: 'POST',\\n    headers: { 'Content-Type': 'application/json' },\\n    body: JSON.stringify({ query: getUserSql, params: [id] })\\n  });\\n  // TypeScript memastikan `result` sesuai dengan tipe `User`\\n  return (await result.json()) as User;\\n}\\n```\\n\\nDengan pola ini, frontend tidak lagi menulis string query secara manual; semua query berada di file terpisah, ter‑type‑checked, dan dapat diuji secara unit.\\n\\n## Kesimpulan\\n\\nPlugin yang memungkinkan TypeScript memeriksa import SQL memperkenalkan paradigma baru dalam pengembangan full‑stack: **type‑safe data access** dari ujung ke ujung. Meskipun menambah beban kompilasi, keuntungan dalam hal keandalan, kecepatan debugging, dan konsistensi skema jauh melebihi biaya tersebut, terutama pada tim yang mengutamakan kecepatan iterasi dan kualitas kode.",
+    "category": "Frontend Development",
+    "tags": [
+      "TypeScript",
+      "SQL",
+      "Plugin",
+      "Developer Experience",
+      "Frontend"
+    ],
+    "date": "Desember 22, 2026",
+    "isoDate": "2026-12-22",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeFEySHN3OGR2OHRkWmlzemFiZm1QZFpUbE02VWFDaVRJekNnRnlnem1ZZ1ZiVXBhNXh4N3dwQW1qLTFBd0Q0cFpiRmJMSXF4N0s1bG1HZnRRWWREWUdWeGQ2NDJmZHFvbFFMdVBhR3kxbWRnNVplTUVReDBPRVowNzIzYW52S0RjYTBZR0xwTmRCZU5O?oc=5",
+    "sourceName": "Buttondown"
+  },
+  {
     "id": "post-1797902258474",
     "slug": "kenapa-tedious-2060-membawa-native-sql-server-vector-support-ke-nodejs",
     "title": "Kenapa tedious 20.6.0 Membawa Native SQL Server Vector Support ke Node.js?",
