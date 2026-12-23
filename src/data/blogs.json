@@ -1,5 +1,25 @@
 [
   {
+    "id": "post-1797988661386",
+    "slug": "kenapa-serangan-siber-mengancam-agensi-pemerintah-dan-membuat-mereka-kehilangan-dana-keamanan-web",
+    "title": "Kenapa Serangan Siber Mengancam Agensi Pemerintah dan Membuat Mereka Kehilangan Dana Keamanan Web?",
+    "summary": "Serangan siber pada agensi pemerintah meningkat, menyebabkan hilangnya dana hibah keamanan web dan menuntut developer mengintegrasikan keamanan dalam arsitektur sejak awal.",
+    "content": "## Pendahuluan\n\nSerangan siber yang menargetkan agensi pemerintah semakin sering terjadi, sebagaimana dilaporkan Trentonian. Banyak lembaga kehilangan dana hibah yang sebelumnya dialokasikan untuk memperkuat keamanan web mereka. Bagi developer, ini bukan sekadar berita; ini menandakan tekanan untuk menyeimbangkan kecepatan pengiriman fitur dengan postur keamanan yang kuat.\n\n> \"Tanpa investasi berkelanjutan, agensi tidak dapat menutup celah kritis yang dimanfaatkan peretas.\" — Trentonian\n\n## Dampak Serangan Siber pada Agensi\n\n- **Kehilangan dana hibah**: Dana yang biasanya dipakai untuk audit keamanan, pelatihan, dan tooling terpaksa dialihkan ke penanggulangan insiden.\n- **Penurunan kepercayaan publik**: Kebocoran data sensitif menurunkan reputasi dan menambah beban regulasi.\n- **Tekanan pada tim engineering**: Developer harus menambahkan lapisan keamanan di tengah sprint yang sudah padat.\n\n## Trade‑off Arsitektur Keamanan\n\n### 1. Monolit vs. Microservices\n\n| Aspek | Monolit | Microservices |\n|------|---------|---------------|\n| Isolasi risiko | Rendah – satu celah dapat memengaruhi seluruh aplikasi | Tinggi – layanan terpisah dapat dipatch secara independen |\n| Kompleksitas deployment | Sederhana | Lebih rumit, memerlukan service mesh atau API gateway |\n| Overhead performa | Lebih cepat (tidak ada jaringan) | Tambahan latency jaringan, tetapi dapat menambahkan rate‑limiting per layanan |\n\nJika sumber daya terbatas, monolit dapat dipertahankan dengan **defense‑in‑depth** pada layer aplikasi (validasi input, CSP, sanitasi). Namun, untuk agensi yang harus mematuhi standar NIST, microservices memberi kontrol granular atas kebijakan keamanan per layanan.\n\n### 2. Server‑Side Rendering (SSR) vs. Client‑Side Rendering (CSR)\n\nSSR mengurangi eksposur data sensitif di browser, namun menambah beban pada server. CSR memberikan pengalaman interaktif cepat, tetapi menuntut implementasi **Content‑Security‑Policy (CSP)** yang ketat untuk mencegah XSS.\n\n## Praktik Pengembangan Aman\n\n- **Validasi dan sanitasi di semua titik masuk**: Gunakan library seperti `express-validator` atau `joi` untuk schema validation.\n- **Implementasi CSP**:\n```js\napp.use((req,res,next)=>{\n  res.setHeader('Content-Security-Policy',\"default-src 'self'; script-src 'self' https://trusted.cdn.com; object-src 'none';\");\n  next();\n});\n```\n- **Rate limiting** untuk API publik:\n```js\nconst rateLimit = require('express-rate-limit');\napp.use('/api/', rateLimit({windowMs:15*60*1000,max:100,standardHeaders:true}));\n```\n- **Penggunaan token pendek dengan refresh token yang disimpan httpOnly cookie** untuk mengurangi risiko pencurian token.\n- **Automated security testing** dalam CI/CD: Integrasikan `npm audit`, `snyk`, dan scanning OWASP ZAP.\n\n## Mengoptimalkan Developer Experience (DX) dengan Keamanan\n\nSering developer menganggap keamanan sebagai beban. Mengintegrasikan keamanan ke dalam workflow dapat meningkatkan DX:\n- **Pre‑commit hooks** dengan `husky` untuk memindai kerentanan sebelum commit.\n- **Template proyek** yang sudah menyertakan konfigurasi CSP, helmet, dan helmet‑csp.\n- **Dashboard observability** yang menampilkan metrik serangan (misalnya, jumlah request diblokir oleh WAF) sehingga tim dapat melihat dampak langsung dari perbaikan.\n\n## Kesimpulan\n\nKehilangan dana hibah menegaskan bahwa keamanan bukan lagi opsi tambahan, melainkan fondasi yang harus di‑embed dalam arsitektur sejak awal. Pilihan arsitektural—monolit vs. microservices, SSR vs. CSR—harus dievaluasi bersama dengan kebutuhan regulasi dan kapasitas tim. Dengan mengadopsi praktik secure‑by‑design, otomatisasi testing, dan tooling yang memperlancar alur kerja, developer dapat menyeimbangkan kecepatan pengiriman dengan postur keamanan yang tangguh, melindungi agensi dari serangan siber yang terus berkembang.",
+    "category": "Architecture & Security",
+    "tags": [
+      "Cybersecurity",
+      "Web Security",
+      "Architecture",
+      "DevOps",
+      "State Agencies"
+    ],
+    "date": "Desember 23, 2026",
+    "isoDate": "2026-12-23",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zUXZ1dk5LUGx6cVFWbkxFbmx6alBuUjRwVGw0aktDSWZOVkxIRW9kbi11Z0llVkJVVlRiM044THlTU3lLa3FEWkk0eHRqOFBFSExFNXZVdkREOTBoZHpYOGhoZFY5Y1ZpS3BLWTFQS3NsM2hpaGNYM1ZWbV9jcjg?oc=5",
+    "sourceName": "Trentonian"
+  },
+  {
     "id": "post-1797938249613",
     "slug": "kenapa-plugin-typescript-memungkinkan-validasi-sql-import",
     "title": "Kenapa Plugin TypeScript Memungkinkan Validasi SQL Import?",

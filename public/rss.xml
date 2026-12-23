@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:17:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:17:41 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Serangan Siber Mengancam Agensi Pemerintah dan Membuat Mereka Kehilangan Dana Keamanan Web?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-serangan-siber-mengancam-agensi-pemerintah-dan-membuat-mereka-kehilangan-dana-keamanan-web</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-serangan-siber-mengancam-agensi-pemerintah-dan-membuat-mereka-kehilangan-dana-keamanan-web</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Architecture &amp; Security</category>
+      <description><![CDATA[Serangan siber pada agensi pemerintah meningkat, menyebabkan hilangnya dana hibah keamanan web dan menuntut developer mengintegrasikan keamanan dalam arsitektur sejak awal.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Plugin TypeScript Memungkinkan Validasi SQL Import?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-plugin-typescript-memungkinkan-validasi-sql-import</link>
