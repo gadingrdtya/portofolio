@@ -1,5 +1,25 @@
 [
   {
+    "id": "post-1798024663898",
+    "slug": "kenapa-plugin-claude-code-membuat-gpu-idle-saya-bekerja",
+    "title": "Kenapa Plugin Claude Code Membuat GPU Idle Saya Bekerja?",
+    "summary": "Penulis membagikan cara mengubah GPU yang tidak terpakai menjadi akselerator inferensi lewat plugin Claude Code, lengkap dengan trade‑off arsitektur dan dampak DX.",
+    "content": "## Pendahuluan\nDeveloper sering menemukan GPU yang terpasang di server namun tidak terpakai karena beban kerja berbasis CPU. Artikel ini menjelaskan plugin Claude Code yang memanfaatkan GPU idle untuk menjalankan model Claude secara lokal, sehingga meningkatkan throughput tanpa menambah biaya cloud.\n\n## Mengapa GPU Idle Menjadi Masalah\n- GPU di cloud atau on‑prem sering dibiarkan idle karena pipeline tidak terintegrasi dengan model inference.\n- Idle GPU berarti sumber daya terbuang dan peluang percepatan tidak dimanfaatkan.\n\n> \"Mengoptimalkan pemanfaatan GPU bukan hanya soal kecepatan, tapi juga tentang mengurangi jejak energi dan biaya operasional,\" – penulis plugin.\n\n## Arsitektur Plugin\nPlugin ini beroperasi sebagai wrapper di sekitar API Claude. Diagram singkat:\n\n| Komponen | Tugas |\n|---|---|\n| Scheduler | Memantau beban CPU dan men-trigger inference ketika GPU idle |\n| GPU Runner | Meng‑load model Claude (quantized) ke CUDA runtime |\n| Cache Layer | Menyimpan hasil tokenisasi untuk mengurangi latency |\n\nScheduler men‑inject request ke GPU Runner lewat queue berbasis Redis. Jika tidak ada job, scheduler men‑sleep dengan exponential backoff untuk menghindari polling berlebihan.\n\n## Implementasi Praktis\nBerikut contoh minimal plugin dalam Python:\n```python\nimport torch, redis, json, time\n\nr = redis.Redis(host='localhost', port=6379)\n\ndef fetch_task():\n    raw = r.lpop('claude:queue')\n    return json.loads(raw) if raw else None\n\ndef run_inference(prompt):\n    # model sudah di‑load di memori GPU\n    tokens = tokenizer.encode(prompt)\n    output = model.generate(torch.tensor(tokens).unsqueeze(0).to('cuda'))\n    return tokenizer.decode(output[0])\n\nwhile True:\n    task = fetch_task()\n    if task:\n        resp = run_inference(task['prompt'])\n        r.rpush('claude:result', json.dumps({'id':task['id'],'response':resp}))\n    else:\n        time.sleep(2)\n```\nKode di atas menekankan tiga hal penting: non‑blocking queue, pemanggilan model di GPU, dan penyimpanan hasil kembali ke Redis.\n\n## Trade‑off & Performansi\n- **Latency vs Throughput**: Menggunakan GPU meningkatkan throughput tetapi menambah latency pada cold start karena model harus dimuat ke memori.\n- **Memory Footprint**: Model Claude berukuran >10GB; quantization ke 8‑bit mengurangi menjadi ~3GB, tetapi mengorbankan sedikit akurasi.\n- **Developer Experience**: Plugin menyediakan CLI `claude-run --prompt \"...\"` yang dapat dipanggil dari CI/CD, sehingga tim tidak perlu menulis boilerplate setiap kali ingin meng‑generate teks.\n\n## Best Practices\n1. **Monitoring GPU Utilization** – gunakan `nvidia-smi --query-gpu=utilization.gpu` dan alert ketika <10% selama >5 menit.\n2. **Batching Requests** – kumpulkan prompt dalam batch size 4‑8 untuk memaksimalkan paralelisme CUDA.\n3. **Graceful Fallback** – jika GPU tidak tersedia, fallback ke API Claude berbasis cloud dengan rate‑limit yang lebih ketat.\n4. **Security** – pastikan prompt tidak mengandung data sensitif; gunakan enkripsi di Redis.\n\n## Kesimpulan\nPlugin Claude Code mengubah GPU idle menjadi akselerator inference yang dapat di‑integrasikan langsung ke pipeline backend. Dengan trade‑off yang jelas antara latency, memori, dan akurasi, developer dapat meningkatkan DX tanpa menambah biaya cloud. Implementasi berbasis queue dan quantized model menjadikannya pilihan praktis untuk tim yang ingin memanfaatkan hardware yang sudah ada.\n",
+    "category": "AI & Developer Tools",
+    "tags": [
+      "Claude",
+      "AI",
+      "Developer Tools",
+      "GPU",
+      "Performance"
+    ],
+    "date": "Desember 23, 2026",
+    "isoDate": "2026-12-23",
+    "readTime": "3 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM1QyTzUwVzF3Z1BRaGpkWGo3bzBndFBFSElGQmpCU2ZPdGNsWmt2M3VOWTJHU04zd08zTWhKY2xESEptYTUxb24yMkp6czEwYTNpUUpnMk5EOUVLSlpVbExfVld3dkYyX1dGdXU1ZGExdVFmTTY5bXNISW8yLXV3S2s0d2NQR0dN?oc=5",
+    "sourceName": "HackerNoon"
+  },
+  {
     "id": "post-1797988661386",
     "slug": "kenapa-serangan-siber-mengancam-agensi-pemerintah-dan-membuat-mereka-kehilangan-dana-keamanan-web",
     "title": "Kenapa Serangan Siber Mengancam Agensi Pemerintah dan Membuat Mereka Kehilangan Dana Keamanan Web?",

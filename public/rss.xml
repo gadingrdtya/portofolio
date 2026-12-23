@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:17:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:17:43 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Plugin Claude Code Membuat GPU Idle Saya Bekerja?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-plugin-claude-code-membuat-gpu-idle-saya-bekerja</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-plugin-claude-code-membuat-gpu-idle-saya-bekerja</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <category>AI &amp; Developer Tools</category>
+      <description><![CDATA[Penulis membagikan cara mengubah GPU yang tidak terpakai menjadi akselerator inferensi lewat plugin Claude Code, lengkap dengan trade‑off arsitektur dan dampak DX.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Serangan Siber Mengancam Agensi Pemerintah dan Membuat Mereka Kehilangan Dana Keamanan Web?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-serangan-siber-mengancam-agensi-pemerintah-dan-membuat-mereka-kehilangan-dana-keamanan-web</link>
