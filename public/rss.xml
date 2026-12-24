@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:17:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:17:34 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Celah Critical di MongoDB Ops Manager Memungkinkan Penyerang Reset Password Admin?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-celah-critical-di-mongodb-ops-manager-memungkinkan-penyerang-reset-password-admin</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-celah-critical-di-mongodb-ops-manager-memungkinkan-penyerang-reset-password-admin</guid>
+      <pubDate>Thu, 24 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[MongoDB Ops Manager mengandung flaw yang memungkinkan penyerang tak terautentikasi mereset password admin, mengancam kontrol penuh database.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Fork Pull Requests Bisa Mencuri Build Secrets dan Kredensial AWS?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-fork-pull-requests-bisa-mencuri-build-secrets-dan-kredensial-aws</link>
