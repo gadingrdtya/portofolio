@@ -1,5 +1,24 @@
 [
   {
+    "id": "post-1798197452027",
+    "slug": "kenapa-serangan-siber-membuat-agen-pemerintah-gagal-dapatkan-hibah-keamanan-web",
+    "title": "Kenapa Serangan Siber Membuat Agen Pemerintah Gagal Dapatkan Hibah Keamanan Web?",
+    "summary": "Serangan siber menimpa banyak lembaga negara, menyebabkan mereka kehilangan hibah untuk meningkatkan keamanan web. Apa implikasinya bagi arsitektur aplikasi?",
+    "content": "## Latar Belakang\nBerita terbaru dari *Ottumwa Courier* mengungkapkan bahwa sejumlah agen negara mengalami serangan siber yang berulang. Akibatnya, mereka kehilangan dana hibah yang seharusnya dialokasikan untuk memperkuat keamanan web. > \"Many state agencies have lost grant funding for web security due to repeated cyberattacks,\" reported Ottumwa Courier.\n\n## Dampak pada Arsitektur Web\nKehilangan dana memaksa tim pengembang harus menyeimbangkan antara:\n- **Keamanan**: Implementasi kontrol ketat seperti CSP, HSTS, dan validasi input.\n- **Kecepatan Pengembangan**: Mempercepat rilis fitur tanpa mengorbankan standar keamanan.\n- **Skalabilitas**: Menjaga performa layanan publik yang biasanya melayani ribuan permintaan per detik.\n\n## Trade‑off Keamanan vs. Kecepatan Pengembangan\n| Aspek | Keuntungan | Risiko |\n|-------|------------|--------|\n| **Strict CSP** | Mencegah XSS secara efektif | Memerlukan audit intensif pada semua inline script dan library pihak ketiga |\n| **Zero‑Trust API Gateway** | Isolasi layanan, audit log terpusat | Tambahan latency dan kompleksitas konfigurasi |\n| **Static Code Analysis** | Deteksi kerentanan dini | Memerlukan integrasi CI/CD yang matang |\n\nPengembang harus menilai **risk tolerance** organisasi. Pada lingkungan pemerintah, toleransi risiko biasanya rendah, sehingga investasi pada kontrol keamanan menjadi prioritas meski menambah beban kerja.\n\n## Praktik Terbaik untuk Mencegah Kehilangan Hibah\n1. **Automasi Keamanan di CI/CD**\n   - Jalankan SAST/DAST pada setiap pull request.\n   - Enforce linting kebijakan keamanan (misal: `eslint-plugin-security`).\n2. **Implementasi Header Keamanan**\n   ```http\n   Content-Security-Policy: default-src 'self'; script-src 'self' https://cdn.trusted.com;\n   X-Content-Type-Options: nosniff\n   X-Frame-Options: SAMEORIGIN\n   Strict-Transport-Security: max-age=31536000; includeSubDomains\n   ```\n   Pastikan semua header dikirim oleh server (NGINX, Apache, atau edge CDN).\n3. **Zero‑Trust Network Segmentation**\n   - Gunakan service mesh (misal: Istio) untuk mengontrol komunikasi antar layanan.\n   - Terapkan mTLS untuk enkripsi end‑to‑end.\n4. **Patch Management Terpusat**\n   - Manfaatkan alat seperti `dependabot` atau `renovate` untuk memperbarui dependensi secara otomatis.\n5. **Audit dan Penilaian Berkala**\n   - Lakukan penetration testing minimal dua kali setahun.\n   - Dokumentasikan temuan dan rencana mitigasi untuk memenuhi persyaratan hibah.\n\n## Contoh Implementasi CSP di Express.js\n```javascript\nconst helmet = require('helmet');\napp.use(\n  helmet.contentSecurityPolicy({\n    directives: {\n      defaultSrc: [\"'self'\"],\n      scriptSrc: [\"'self'\", 'https://cdn.trusted.com'],\n      styleSrc: [\"'self'\", 'https://fonts.googleapis.com'],\n      imgSrc: [\"'self'\", 'data:'],\n    },\n  })\n);\n```\nKode di atas menambahkan CSP secara otomatis pada setiap respons, mengurangi peluang injeksi skrip berbahaya.\n\n## Kesimpulan\nKehilangan hibah karena kegagalan keamanan bukan sekadar masalah anggaran, melainkan sinyal bahwa **arsitektur aplikasi** harus dirancang dengan prinsip *security‑by‑design*. Pengembang web harus mengintegrasikan kontrol keamanan sejak fase desain, mengotomatiskan pemeriksaan di pipeline CI/CD, dan memilih trade‑off yang tepat antara kecepatan rilis dan ketahanan terhadap serangan. Dengan pendekatan ini, agen pemerintah tidak hanya melindungi data warga, tetapi juga menjaga kelangsungan pendanaan untuk inovasi digital di masa depan.",
+    "category": "Architecture & Security",
+    "tags": [
+      "Web Security",
+      "Cybersecurity",
+      "Architecture",
+      "DevOps"
+    ],
+    "date": "Desember 25, 2026",
+    "isoDate": "2026-12-25",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQOF8tTk1hVERtamotc3VVeXliOGtJa1hsRDZndVZRSXZaczZuQTU1RmV3ci1fNGE1c3o5d29xQTBySHREbEtfNkIwbHhwdG9TWmxlanBtU3ZqbVF1VUZCc0ZpOF9icm04U25zYklIN1poMk1uNmV0UldWUENXVkFFR0FFUEZJM1kyOVpOQXJqaXF0Yk5LMndiQ3pZM3dNNXhHeEp2MlBnYlhiYVVoc2lBcXZidUpHM1RYUFFPdmVnUG9yOWU2MjBiUXoyelJobTBrbG5oSVZ3TzVRRzF3NEdJVTRJMUFWd2lOQ1ZaOGNnOFFsSlZyZzlsdHJjc2l4OUdWYjdycUtFaUFibVk4cFJNWEVxRQ?oc=5",
+    "sourceName": "Ottumwa Courier"
+  },
+  {
     "id": "post-1798161456212",
     "slug": "kenapa-frontend-developer-harus-memanfaatkan-data-real-time-seperti-profil-christian-vite-chavez",
     "title": "Kenapa Frontend Developer Harus Memanfaatkan Data Real-Time Seperti Profil Christian Vite Chavez?",
