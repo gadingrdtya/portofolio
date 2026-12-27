@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:17:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:17:30 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Kerentanan JSON.parse di Node.js Membahayakan Aplikasi Anda?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-kerentanan-json-parse-di-nodejs-membahayakan-aplikasi-anda</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-kerentanan-json-parse-di-nodejs-membahayakan-aplikasi-anda</guid>
+      <pubDate>Sun, 27 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[Microsoft mengungkap kerentanan kritis pada JSON.parse di Node.js yang dapat dieksploitasi untuk Remote Code Execution, memaksa tim backend memperkuat parsing data JSON.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Praktik Keamanan Docker Penting untuk Developer?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-praktik-keamanan-docker-penting-untuk-developer</link>
