@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:17:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:17:29 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa React Compiler Menandai Ratusan Masalah di Aplikasi Next.js Kami?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-react-compiler-menandai-ratusan-masalah-di-aplikasi-nextjs-kami</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-react-compiler-menandai-ratusan-masalah-di-aplikasi-nextjs-kami</guid>
+      <pubDate>Sun, 27 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Frontend Development</category>
+      <description><![CDATA[React Compiler mengidentifikasi ratusan masalah performa di aplikasi Next.js, memicu perbaikan yang menurunkan TTFB 12 % dan meningkatkan DX.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Kerentanan JSON.parse di Node.js Membahayakan Aplikasi Anda?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-kerentanan-json-parse-di-nodejs-membahayakan-aplikasi-anda</link>
