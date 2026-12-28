@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:17:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:17:47 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Guide Perbaikan 3D Miata Berbasis AI Mengubah Cara Kita Membuat Dokumentasi Teknis?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-guide-perbaikan-3d-miata-berbasis-ai-mengubah-cara-kita-membuat-dokumentasi-teknis</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-guide-perbaikan-3d-miata-berbasis-ai-mengubah-cara-kita-membuat-dokumentasi-teknis</guid>
+      <pubDate>Mon, 28 Dec 2026 01:00:00 GMT</pubDate>
+      <category>AI &amp; Developer Tools</category>
+      <description><![CDATA[Garage meluncurkan guide perbaikan 3D Miata open‑source yang dibangun dengan Claude Code dan Three.js, memperkenalkan workflow AI‑driven untuk dokumentasi teknik interaktif.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Serangan Siber Mengancam Agensi Negara dan Menghilangkan Dana Hibah Keamanan Web?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-serangan-siber-mengancam-agensi-negara-dan-menghilangkan-dana-hibah-keamanan-web</link>
