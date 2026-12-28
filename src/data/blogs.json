@@ -1,5 +1,25 @@
 [
   {
+    "id": "post-1798420652996",
+    "slug": "kenapa-serangan-siber-mengancam-agensi-negara-dan-menghilangkan-dana-hibah-keamanan-web",
+    "title": "Kenapa Serangan Siber Mengancam Agensi Negara dan Menghilangkan Dana Hibah Keamanan Web?",
+    "summary": "Banyak agensi negara terkena serangan siber, kehilangan dana hibah untuk keamanan web, memaksa tim dev revisi arsitektur dan praktik keamanan.",
+    "content": "## Pendahuluan\\nSerangan siber yang menargetkan agensi pemerintah kini menjadi headline utama. Laporan WJTV mengungkap bahwa sejumlah agensi kehilangan dana hibah yang sebelumnya dialokasikan untuk memperkuat keamanan web mereka. Bagi developer, ini bukan sekadar berita politik, melainkan panggilan untuk meninjau kembali arsitektur aplikasi publik yang mereka bangun.\\n\\n## Dampak Nyata pada Pengembangan Web\\n> \\\"Tanpa dana hibah, tim keamanan harus mengandalkan sumber daya internal, yang sering kali terbatas.\\\"\\n\\n- **Kehilangan dana** berarti penundaan upgrade infrastruktur, seperti Web Application Firewall (WAF) atau layanan scanning otomatis.\\n- **Peningkatan risiko**: aplikasi yang tidak terpatch menjadi sasaran empuk bagi ransomware atau credential stuffing.\\n- **Tekanan pada tim dev**: mereka harus menambahkan lapisan keamanan tanpa tambahan anggaran, memaksa pilihan trade‑off antara performa dan proteksi.\\n\\n## Trade‑off Arsitektur Keamanan\\nDari sudut pandang seorang full‑stack engineer, ada tiga area kritis yang harus dipertimbangkan:\\n\\n1. **Edge Security vs. Origin Security**\\n   - *Edge*: Menggunakan CDN dengan WAF terintegrasi dapat memfilter traffic berbahaya sebelum mencapai server. Namun, menambah biaya layanan CDN premium.\\n   - *Origin*: Memperkuat server origin dengan hardening OS, CSP, dan rate limiting. Ini lebih murah, tapi menambah beban pada server dan potensi latency.\\n2. **Stateless JWT vs. Session Store**\\n   - JWT memudahkan skalabilitas karena tidak memerlukan penyimpanan sesi, tetapi jika tidak di‑rotate dengan benar, token dapat menjadi vektor pencurian.\\n   - Session store (Redis) memberi kontrol revocation yang lebih baik, namun menambah kompleksitas deployment.\\n3. **Automated Scanning vs. Manual Code Review**\\n   - Alat scanning (OWASP ZAP, Snyk) dapat dijalankan CI/CD, mengurangi beban tim security. Namun, false positive dapat memperlambat release.\\n   - Review manual menangkap logika bisnis yang tidak terdeteksi oleh scanner, tetapi memakan waktu.\\n\\nBerikut tabel perbandingan singkat:\\n\\n| Faktor | Edge Security | Origin Security |\\n|--------|---------------|-----------------|\\n| Biaya  | Tinggi (CDN premium) | Rendah (in‑house) |\\n| Latency| Rendah (cache) | Potensial tinggi |\\n| Skalabilitas| Tinggi | Bergantung pada kapasitas server |\\n\\n## Praktik Terbaik untuk Tim Pengembang\\n- **Implementasikan Content Security Policy (CSP) secara ketat**. Contoh header minimal:\\n```\nContent-Security-Policy: default-src 'self'; script-src 'self' https://cdn.example.com; object-src 'none'; base-uri 'none';\n```\\n- **Gunakan mekanisme token rotation**. Refresh token disimpan di HttpOnly cookie dengan SameSite=Strict.\\n- **Integrasikan security testing ke pipeline CI/CD**. Tambahkan langkah `npm audit` atau `snyk test` sebelum merge.\\n- **Audit third‑party dependencies** secara berkala; banyak serangan memanfaatkan paket npm yang tidak terupdate.\\n- **Documentasikan incident response**. Simpan playbook yang menjelaskan langkah mitigasi ketika WAF menolak traffic atau terjadi breach.\\n\\n## Kesimpulan\\nKehilangan dana hibah bukan hanya masalah anggaran, melainkan sinyal bahwa tim pengembang harus menjadi penjaga utama keamanan aplikasi. Dengan memilih arsitektur yang tepat—menggabungkan edge protection, kebijakan CSP yang kuat, dan proses keamanan otomatis—developer dapat menutup celah tanpa menambah beban biaya yang signifikan. Pada akhirnya, keamanan menjadi bagian integral dari pengalaman pengembang (DX) dan kualitas produk.",
+    "category": "Architecture & Security",
+    "tags": [
+      "Cybersecurity",
+      "Web Security",
+      "State Agencies",
+      "Grant Funding",
+      "Developer Practices"
+    ],
+    "date": "Desember 28, 2026",
+    "isoDate": "2026-12-28",
+    "readTime": "3 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSkJQVVF5czhYS2FSTHlEMXRPNnJPNy01ZWVsMTFSVXEwSlVUMlJHYTJmanUwQzFBa3V2U244NHNIaGozemZlWW9mMVJ5Um4wNzJBS2FzRVFPRDZlc1NHMzY4amszcnR6dXVFS2JQa1EwS0dtZXhkdE10cUNaelFpb0xCY2wydjRqem1KWGFaOUdMZzFVbWhlRmtTU1lBdG54T3NfMGNHRnRxeUhVM241REpCaXJRSXZTRHZvWmVWUklQZm53YkpKcTVxbVjSAcMBQVVfeXFMTWxQbmpvOGZjZlBuRENiZDVWV29iUm43aTZhVjZwbFV0ZHh3T2FmWUhNdXUwTGxpX1NrOVgwX0hQbjU1eXAyelVwVDMzRC1MNjd3dFJnTUNjUGZfQjh5UEZPOUJHSlRIeFJRd1gyZzRZSG1SWlV4T1FscVYtQndqYWJaU2dZbldpS2s4QWdGZ2tQZ3FwRU5yT2J1dzl6ZEdRN0V4Q1p4YldqMndtbFBVYU9fdXZTd1I3U3U4YnFXN1NxeGc4?oc=5",
+    "sourceName": "WJTV"
+  },
+  {
     "id": "post-1798370249221",
     "slug": "kenapa-react-compiler-menandai-ratusan-masalah-di-aplikasi-nextjs-kami",
     "title": "Kenapa React Compiler Menandai Ratusan Masalah di Aplikasi Next.js Kami?",

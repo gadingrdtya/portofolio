@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:17:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:17:33 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Serangan Siber Mengancam Agensi Negara dan Menghilangkan Dana Hibah Keamanan Web?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-serangan-siber-mengancam-agensi-negara-dan-menghilangkan-dana-hibah-keamanan-web</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-serangan-siber-mengancam-agensi-negara-dan-menghilangkan-dana-hibah-keamanan-web</guid>
+      <pubDate>Mon, 28 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Architecture &amp; Security</category>
+      <description><![CDATA[Banyak agensi negara terkena serangan siber, kehilangan dana hibah untuk keamanan web, memaksa tim dev revisi arsitektur dan praktik keamanan.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa React Compiler Menandai Ratusan Masalah di Aplikasi Next.js Kami?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-react-compiler-menandai-ratusan-masalah-di-aplikasi-nextjs-kami</link>
