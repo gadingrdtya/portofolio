@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:17:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:17:32 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Menjaga Logical Replication Slots di RDS Saat Upgrade PostgreSQL Penting untuk Developer?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-menjaga-logical-replication-slots-di-rds-saat-upgrade-postgresql</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-menjaga-logical-replication-slots-di-rds-saat-upgrade-postgresql</guid>
+      <pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Backend &amp; Database</category>
+      <description><![CDATA[AWS menambahkan panduan menjaga logical replication slots selama upgrade RDS PostgreSQL, mengurangi downtime dan kehilangan data replikasi.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Misconfiguration Supabase Bisa Membobol Order Requirements & Profile Limits?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-misconfiguration-supabase-bisa-membobol-order-requirements-profile-limits</link>
