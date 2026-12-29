@@ -1,5 +1,24 @@
 [
   {
+    "id": "post-1798507051179",
+    "slug": "kenapa-misconfiguration-supabase-bisa-membobol-order-requirements-profile-limits",
+    "title": "Kenapa Misconfiguration Supabase Bisa Membobol Order Requirements & Profile Limits?",
+    "summary": "Supabase misconfiguration dapat dieksploitasi untuk melewati batas order dan profil, mengancam keamanan aplikasi web.",
+    "content": "## Pendahuluan\nSupabase semakin populer sebagai backend-as-a-service, namun kemudahan konfigurasi sering menimbulkan celah keamanan. Artikel HackerNoon terbaru mengungkap bagaimana serangkaian misconfiguration dapat dipakai untuk melewati persyaratan order dan batas profil.\n\n## Apa Itu Supabase?\nSupabase menyediakan Postgres, Auth, Storage, dan Realtime API dalam satu paket. Karena semua komponen terhubung lewat satu proyek, satu kesalahan konfigurasi dapat berantai ke seluruh stack.\n\n## Rantai Misconfiguration yang Sering Terlewat\n- **Policy RLS (Row Level Security) tidak diaktifkan** pada tabel yang menyimpan order.\n- **JWT claims** tidak divalidasi secara ketat, memungkinkan manipulasi `role` atau `sub`.\n- **Bucket storage** publik tanpa aturan `allowedMimeTypes`.\n- **Webhook** yang menerima payload tanpa verifikasi signature.\n\n> \"Tanpa RLS, setiap user dapat membaca atau menulis ke semua baris, termasuk yang bukan miliknya,\" – penulis HackerNoon.\n\n## Dampak pada Order Requirements & Profile Limits\nDengan menggabungkan tiga titik lemah di atas, penyerang dapat:\n1. Membuat order palsu tanpa melewati batas kuota.\n2. Memodifikasi profil pengguna lain untuk meningkatkan limit.\n3. Mengakses file storage yang seharusnya privat.\n\n## Praktik Terbaik untuk Mencegah\n1. **Aktifkan RLS dan definisikan policy yang eksplisit**\n   ```sql\n   ALTER TABLE orders ENABLE ROW LEVEL SECURITY;\n   CREATE POLICY user_orders ON orders\n     USING (auth.uid() = user_id);\n   ```\n2. **Validasi JWT secara server-side**\n   ```js\n   const { verify } = require('jsonwebtoken');\n   const payload = verify(token, process.env.SUPABASE_JWT_SECRET);\n   if (!payload.role || payload.role !== 'authenticated') throw new Error('Invalid role');\n   ```\n3. **Gunakan bucket policies dengan `allowedMimeTypes` dan `public: false`**\n4. **Verifikasi signature pada webhook** menggunakan HMAC‑SHA256.\n5. **Audit log** secara rutin lewat Supabase `pg_stat_activity` atau integrasi dengan Loki.\n\n### Contoh Kebijakan Supabase Storage\n```json\n{\n  \"public\": false,\n  \"allowedMimeTypes\": [\"image/png\",\"image/jpeg\"],\n  \"maxSize\": 5242880\n}\n```\n\n## Kesimpulan\nMisconfiguration pada Supabase bukan hanya masalah konfigurasi satu layanan, melainkan rangkaian titik lemah yang dapat dimanfaatkan secara berantai. Dengan menegakkan RLS, memperketat validasi JWT, dan mengamankan storage serta webhook, tim DevOps dapat menurunkan risiko eksposur data dan melindungi batasan bisnis seperti order quota.\n",
+    "category": "DevOps & Cloud",
+    "tags": [
+      "Supabase",
+      "Misconfiguration",
+      "Security",
+      "DevOps"
+    ],
+    "date": "Desember 29, 2026",
+    "isoDate": "2026-12-29",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTW9WWnhFVzhYRXZMM201S3NzVG0tQzhfd29PY0dOWS0zX0FhM1pvVTFSblBWcVRkREx3UkczTm1pWENmRjNKUTBnczNtSTNXOFZ1bDdMb0R1akw2VXpFZ09TVHpXUUtjQXcyWFN3bFB5MGdTR3AzcGYtVnhaYWRQcW5jQ25OcjhSWjBBWFlHQWJxYnVMTzNKUlBpYWJ6OWpROF9DeGRnMURqMXN5amVCSg?oc=5",
+    "sourceName": "HackerNoon"
+  },
+  {
     "id": "post-1798456667282",
     "slug": "kenapa-guide-perbaikan-3d-miata-berbasis-ai-mengubah-cara-kita-membuat-dokumentasi-teknis",
     "title": "Kenapa Guide Perbaikan 3D Miata Berbasis AI Mengubah Cara Kita Membuat Dokumentasi Teknis?",

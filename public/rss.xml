@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:17:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:17:31 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Misconfiguration Supabase Bisa Membobol Order Requirements & Profile Limits?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-misconfiguration-supabase-bisa-membobol-order-requirements-profile-limits</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-misconfiguration-supabase-bisa-membobol-order-requirements-profile-limits</guid>
+      <pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
+      <category>DevOps &amp; Cloud</category>
+      <description><![CDATA[Supabase misconfiguration dapat dieksploitasi untuk melewati batas order dan profil, mengancam keamanan aplikasi web.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Guide Perbaikan 3D Miata Berbasis AI Mengubah Cara Kita Membuat Dokumentasi Teknis?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-guide-perbaikan-3d-miata-berbasis-ai-mengubah-cara-kita-membuat-dokumentasi-teknis</link>
