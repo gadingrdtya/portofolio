@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:17:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:17:29 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Agentic Browsers Mengembalikan Keamanan Web 20 Tahun ke Belakang?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-agentic-browsers-mengembalikan-keamanan-web-20-tahun-ke-belakang</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-agentic-browsers-mengembalikan-keamanan-web-20-tahun-ke-belakang</guid>
+      <pubDate>Wed, 30 Dec 2026 01:00:00 GMT</pubDate>
+      <category>Architecture &amp; Security</category>
+      <description><![CDATA[Browser yang dapat bertindak secara mandiri (agentic) memperkenalkan skrip otomatis yang mengurangi kontrol keamanan, menurunkan standar keamanan web hingga era 2000-an.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Vite 8 Beralih dari esbuild ke Oxc untuk Aplikasi React Produksi?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-vite-8-beralih-dari-esbuild-ke-oxc-untuk-aplikasi-react-produksi</link>
