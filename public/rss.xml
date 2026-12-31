@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:17:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:17:46 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Coding Agents dan Automasi Mengubah Praktik DevOps di 2026?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-coding-agents-dan-automasi-mengubah-praktik-devops-di-2026</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-coding-agents-dan-automasi-mengubah-praktik-devops-di-2026</guid>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 GMT</pubDate>
+      <category>DevOps &amp; Cloud</category>
+      <description><![CDATA[GitHub Engineering mengungkap bagaimana coding agents, automasi, dan integrasi Git mengoptimalkan alur kerja DevOps serta meningkatkan DX pada 2026.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa 4 Perintah Ini Membuat Claude Code Lebih Efisien dan Tidak Membingungkan?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-4-perintah-ini-membuat-claude-code-lebih-efisien-dan-tidak-membingungkan</link>
