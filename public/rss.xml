@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:17:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:17:30 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa 4 Perintah Ini Membuat Claude Code Lebih Efisien dan Tidak Membingungkan?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-4-perintah-ini-membuat-claude-code-lebih-efisien-dan-tidak-membingungkan</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-4-perintah-ini-membuat-claude-code-lebih-efisien-dan-tidak-membingungkan</guid>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 GMT</pubDate>
+      <category>AI &amp; Developer Tools</category>
+      <description><![CDATA[Empat perintah rahasia Claude Code mengurangi friksi, mempercepat iterasi, dan meningkatkan DX bagi developer web modern.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Agentic Browsers Mengembalikan Keamanan Web 20 Tahun ke Belakang?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-agentic-browsers-mengembalikan-keamanan-web-20-tahun-ke-belakang</link>
