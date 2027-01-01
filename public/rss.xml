@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:17:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:17:29 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Next.js 15 RC 2 Mengubah Cara Kita Mengoptimalkan Rendering di Frontend?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-nextjs-15-rc-2-mengubah-cara-kita-mengoptimalkan-rendering-di-frontend</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-nextjs-15-rc-2-mengubah-cara-kita-mengoptimalkan-rendering-di-frontend</guid>
+      <pubDate>Fri, 01 Jan 2027 01:00:00 GMT</pubDate>
+      <category>Frontend Development</category>
+      <description><![CDATA[Next.js 15 RC 2 hadir dengan Server Components generasi baru, streaming data yang lebih halus, dan DX yang dipercepat, menargetkan performa front‑end modern.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Kerentanan Brotli di Node.js Harus Jadi Prioritas Anda?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-kerentanan-brotli-di-nodejs-harus-jadi-prioritas-anda</link>
