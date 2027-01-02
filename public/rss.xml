@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:17:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:17:27 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa OAuth 2.0 Zendesk Menjadi Pilihan Utama untuk Integrasi API?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-oauth-2-0-zendesk-menjadi-pilihan-utama-untuk-integrasi-api</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-oauth-2-0-zendesk-menjadi-pilihan-utama-untuk-integrasi-api</guid>
+      <pubDate>Sat, 02 Jan 2027 01:00:00 GMT</pubDate>
+      <category>Architecture &amp; Security</category>
+      <description><![CDATA[Zendesk memperkenalkan alur OAuth 2.0 standar yang memungkinkan integrasi API aman, dengan token scoped, refresh otomatis, dan kontrol granular.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa Next.js 15 RC 2 Mengubah Cara Kita Mengoptimalkan Rendering di Frontend?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-nextjs-15-rc-2-mengubah-cara-kita-mengoptimalkan-rendering-di-frontend</link>
