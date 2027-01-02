@@ -1,5 +1,24 @@
 [
   {
+    "id": "post-1798888650240",
+    "slug": "kenapa-claude-code-meminta-49-4-jam-sleep-commands",
+    "title": "Kenapa Claude Code Meminta 49.4 Jam Sleep Commands?",
+    "summary": "Claude Code mencatat total 49,4 jam perintah sleep, menimbulkan pertanyaan tentang dampak latensi, biaya token, dan arsitektur integrasi bagi developer.",
+    "content": "## Pendahuluan\nBaru-baru ini, Claude Code melaporkan bahwa perintah **sleep** yang diminta mencapai **49,4 jam** total dalam satu periode penggunaan. Angka ini menimbulkan pertanyaan penting bagi developer: bagaimana beban “idle time” pada AI coding assistant memengaruhi produktivitas, biaya token, dan arsitektur integrasi?\n\n## Apa Itu Sleep Command?\nSleep command pada Claude Code adalah instruksi yang menunda eksekusi respons AI selama interval waktu yang ditentukan, biasanya untuk menunggu hasil proses eksternal atau mengatur throttling permintaan. Pada API, hal ini diwujudkan dengan parameter `sleep_seconds`.\n\n```json\n{\\\"model\\\": \\\"claude-code-1.3\\\", \\\"prompt\\\": \\\"...\\\", \\\"sleep_seconds\\\": 30}\n```\n\n## Dampak pada Developer Experience (DX)\n\n- **Latensi Terukur** – Menggunakan sleep meningkatkan total waktu respons, yang dapat memperlambat loop pengembangan bila tidak dikelola.\n- **Penggunaan Token** – Selama periode sleep, token tidak diproses, namun sesi tetap terbuka, menambah biaya penyimpanan konteks.\n- **Kontrol Alur Kerja** – Sleep memberi kontrol pada skenario async, misalnya menunggu hasil CI/CD sebelum melanjutkan refactoring otomatis.\n\n> “Sleep commands memberi fleksibilitas, tetapi harus dipertimbangkan sebagai beban tambahan pada pipeline CI/CD.” – *Tim Engineering Claude*\n\n## Trade‑off Arsitektural\n\n| Aspek | Menggunakan Sleep | Tanpa Sleep |\n|------|-------------------|-------------|\n| **Responsivitas** | Lebih lambat, cocok untuk batch processing | Cepat, ideal untuk interaksi real‑time |\n| **Biaya Token** | Lebih tinggi karena sesi tetap aktif | Lebih rendah |\n| **Kompleksitas Kode** | Membutuhkan kontrol waktu dan retry | Sederhana, langsung |\n| **Skalabilitas** | Risiko bottleneck pada high‑concurrency | Lebih mudah di‑scale |\n\n### Kapan Harus Pakai Sleep?\n1. **Integrasi dengan Layanan Eksternal** – Misalnya menunggu hasil linting atau security scan.\n2. **Rate‑Limiting** – Mengatur laju panggilan API untuk menghindari throttling.\n3. **Batch Refactoring** – Menjalankan serangkaian perubahan kode secara berurutan dengan jeda.\n\n### Kapan Hindari?\n- **IDE Autocomplete** – Pengguna mengharapkan jawaban instan.\n- **Hot‑Reload Development** – Setiap milidetik penting untuk feedback loop.\n\n## Praktik Terbaik untuk Mengelola Sleep Commands\n\n1. **Batas Waktu Maksimum** – Tetapkan ceiling, misalnya 60 detik, untuk menghindari “hang” yang tak terduga.\n2. **Fallback Timeout** – Implementasikan mekanisme fallback jika sleep melebihi batas.\n3. **Monitoring & Logging** – Catat durasi sleep di log observability untuk analisis biaya.\n4. **Batching Requests** – Gabungkan beberapa permintaan kecil menjadi satu sesi dengan satu sleep, mengurangi overhead sesi.\n\n## Implementasi Contoh di Node.js\n\n```js\nimport { ClaudeClient } from 'claude-sdk';\n\nasync function generateRefactor(code) {\n  const client = new ClaudeClient({ apiKey: process.env.CLAUDE_KEY });\n  const response = await client.complete({\n    model: 'claude-code-1.3',\n    prompt: `Refactor the following code:\\n${code}`,\n    sleep_seconds: 20 // menunggu hasil analisis statis eksternal\n  });\n  return response.text;\n}\n```\n\n## Kesimpulan\nSleep commands pada Claude Code bukan sekadar fitur “menunggu”, melainkan alat kontrol alur kerja yang harus dipertimbangkan secara strategis. Developer harus menyeimbangkan antara fleksibilitas asynchronous dan dampak pada latensi serta biaya token. Dengan menerapkan batasan, fallback, dan observasi yang tepat, tim dapat memanfaatkan sleep tanpa mengorbankan kecepatan pengembangan.",
+    "category": "AI & Developer Tools",
+    "tags": [
+      "Claude",
+      "AI Coding Assistant",
+      "Developer Tools",
+      "Performance"
+    ],
+    "date": "Januari 2, 2027",
+    "isoDate": "2027-01-02",
+    "readTime": "4 min read",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd0dmZHdxc05kNXltanBQR2p1dEhtaDhZbVVTTTRFSlUtY3JGMThKcHBIcUJFcEFRZDUxT1I5dG4tVl85d2dkdkhrY0FXdlVrb3Fia0dJZHQ5SFVOa3Q1Nmp2Z2E0Z3FncGdoN3ppRHBFeTR2VlhESDBYYnc2MXE5dkRjZw?oc=5",
+    "sourceName": "remio"
+  },
+  {
     "id": "post-1798852647733",
     "slug": "kenapa-oauth-2-0-zendesk-menjadi-pilihan-utama-untuk-integrasi-api",
     "title": "Kenapa OAuth 2.0 Zendesk Menjadi Pilihan Utama untuk Integrasi API?",

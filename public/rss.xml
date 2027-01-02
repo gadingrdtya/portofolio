@@ -5,9 +5,18 @@
     <link>https://gadingrdtya.my.id/blog</link>
     <description>Factual tech dispatches, architecture explainers, software engineering analyses, and hardware developments.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:17:27 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:17:30 GMT</lastBuildDate>
     <atom:link href="https://gadingrdtya.my.id/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title><![CDATA[Kenapa Claude Code Meminta 49.4 Jam Sleep Commands?]]></title>
+      <link>https://gadingrdtya.my.id/blog/kenapa-claude-code-meminta-49-4-jam-sleep-commands</link>
+      <guid isPermaLink="true">https://gadingrdtya.my.id/blog/kenapa-claude-code-meminta-49-4-jam-sleep-commands</guid>
+      <pubDate>Sat, 02 Jan 2027 01:00:00 GMT</pubDate>
+      <category>AI &amp; Developer Tools</category>
+      <description><![CDATA[Claude Code mencatat total 49,4 jam perintah sleep, menimbulkan pertanyaan tentang dampak latensi, biaya token, dan arsitektur integrasi bagi developer.]]></description>
+      <source url="https://gadingrdtya.my.id/rss.xml">Gading Raditya Pratama Tech Dispatch</source>
+    </item>
     <item>
       <title><![CDATA[Kenapa OAuth 2.0 Zendesk Menjadi Pilihan Utama untuk Integrasi API?]]></title>
       <link>https://gadingrdtya.my.id/blog/kenapa-oauth-2-0-zendesk-menjadi-pilihan-utama-untuk-integrasi-api</link>
